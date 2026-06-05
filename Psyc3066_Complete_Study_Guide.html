@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cross-Cultural Psychology – Psyc 3066 | Complete Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Serif+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0d1b2a;
+  --navy-mid: #152437;
+  --navy-light: #1e3a5f;
+  --gold: #e8a020;
+  --gold-light: #f4c056;
+  --cream: #fdf8f0;
+  --white: #ffffff;
+  --text: #1a2433;
+  --text-light: #4a5568;
+  --blue-card: #e8f4fd;
+  --blue-border: #3182ce;
+  --green-card: #f0fff4;
+  --green-border: #38a169;
+  --orange-card: #fffbeb;
+  --orange-border: #d97706;
+  --red-card: #fff5f5;
+  --red-border: #e53e3e;
+  --purple-card: #faf5ff;
+  --purple-border: #805ad5;
+  --teal-card: #e6fffa;
+  --teal-border: #0d9488;
+  --sidebar-w: 300px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+#sidebar {
+  width: var(--sidebar-w);
+  background: var(--navy);
+  position: fixed;
+  top: 0; left: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) var(--navy-mid);
+}
+#sidebar::-webkit-scrollbar { width: 4px; }
+#sidebar::-webkit-scrollbar-thumb { background: var(--gold); }
+
+.sidebar-header {
+  background: linear-gradient(135deg, var(--navy-light), var(--navy));
+  padding: 24px 20px;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.sidebar-header .course-code {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.sidebar-header h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--white);
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+.sidebar-header .author {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.nav-section {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.nav-group-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding: 10px 20px 4px;
+  opacity: 0.8;
+}
+.nav-item {
+  display: block;
+  padding: 7px 20px 7px 28px;
+  font-size: 12.5px;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.2s;
+  line-height: 1.4;
+  position: relative;
+}
+.nav-item::before {
+  content: '›';
+  position: absolute;
+  left: 16px;
+  color: var(--gold);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.nav-item:hover, .nav-item.active {
+  color: var(--white);
+  background: rgba(255,255,255,0.06);
+}
+.nav-item:hover::before, .nav-item.active::before { opacity: 1; }
+
+.exam-badge {
+  margin: 16px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #7c2d12, #c2410c);
+  border-radius: 8px;
+  font-size: 12px;
+  color: #fef3c7;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ===== MAIN CONTENT ===== */
+#main {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  min-height: 100vh;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #1e3a5f 50%, #0d4a6e 100%);
+  padding: 60px 60px 50px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%; right: -10%;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(228,160,32,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold), #f4c056, var(--gold));
+}
+.hero-tag {
+  display: inline-block;
+  background: rgba(228,160,32,0.2);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  color: var(--white);
+  font-size: 42px;
+  line-height: 1.15;
+  font-weight: 900;
+  margin-bottom: 16px;
+  max-width: 700px;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--gold);
+}
+.hero-sub {
+  color: #94a3b8;
+  font-size: 17px;
+  max-width: 600px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.hero-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.meta-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #cbd5e0;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 20px;
+}
+.meta-pill svg { width:14px; height:14px; color: var(--gold); }
+
+/* CONTENT AREA */
+.content {
+  padding: 40px 60px 80px;
+  max-width: 1000px;
+}
+
+/* SECTION HEADERS */
+.chapter-block {
+  margin-top: 56px;
+  scroll-margin-top: 20px;
+}
+.chapter-number {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.chapter-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+  border-left: 5px solid var(--gold);
+  padding-left: 16px;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--navy-light);
+  margin: 36px 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  scroll-margin-top: 20px;
+}
+.section-title .icon {
+  width: 28px; height: 28px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.sub-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 24px 0 10px;
+}
+
+/* PROSE */
+p {
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+/* CARDS */
+.def-card {
+  background: var(--blue-card);
+  border-left: 4px solid var(--blue-border);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.def-card .card-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--blue-border);
+  margin-bottom: 6px;
+}
+.def-card p { margin-bottom: 0; font-size: 15px; }
+.def-card .term {
+  font-weight: 700;
+  color: var(--blue-border);
+}
+
+.key-card {
+  background: var(--orange-card);
+  border-left: 4px solid var(--orange-border);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.key-card .card-label { color: var(--orange-border); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+.key-card p { margin-bottom: 0; font-size: 15px; }
+
+.example-card {
+  background: var(--green-card);
+  border-left: 4px solid var(--green-border);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.example-card .card-label { color: var(--green-border); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+.example-card p { margin-bottom: 0; font-size: 15px; }
+
+.amharic-card {
+  background: var(--purple-card);
+  border: 1px dashed var(--purple-border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.amharic-card .card-label {
+  color: var(--purple-border);
+  font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px;
+  display: flex; align-items: center; gap: 6px;
+}
+.amharic-card p { margin-bottom: 0; font-size: 15px; color: #553c9a; }
+
+.note-card {
+  background: var(--red-card);
+  border-left: 4px solid var(--red-border);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.note-card .card-label { color: var(--red-border); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+.note-card p { margin-bottom: 0; font-size: 15px; }
+
+.teal-card {
+  background: var(--teal-card);
+  border-left: 4px solid var(--teal-border);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.teal-card .card-label { color: var(--teal-border); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+.teal-card p { margin-bottom: 0; font-size: 15px; }
+
+/* CONCEPT GRID */
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.concept-box {
+  background: var(--white);
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--gold);
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+.concept-box h4 { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.concept-box p { font-size: 13px; color: var(--text-light); margin-bottom: 0; line-height: 1.5; }
+
+/* TABLE */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.styled-table thead tr {
+  background: var(--navy);
+  color: var(--white);
+}
+.styled-table th { padding: 12px 16px; text-align: left; font-weight: 600; }
+.styled-table td { padding: 11px 16px; border-bottom: 1px solid #e2e8f0; }
+.styled-table tbody tr:nth-child(even) { background: #f8fafc; }
+.styled-table tbody tr:hover { background: var(--blue-card); }
+
+/* TAKEAWAY BOX */
+.takeaway {
+  background: linear-gradient(135deg, var(--navy), var(--navy-light));
+  color: var(--white);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin: 32px 0;
+  position: relative;
+  overflow: hidden;
+}
+.takeaway::after {
+  content: '✦';
+  position: absolute;
+  right: 20px; top: 16px;
+  font-size: 40px;
+  color: rgba(228,160,32,0.15);
+}
+.takeaway h3 { color: var(--gold); font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+.takeaway ul { padding-left: 18px; }
+.takeaway li { margin-bottom: 6px; font-size: 14.5px; line-height: 1.6; color: #e2e8f0; }
+
+/* LIST STYLES */
+ul.content-list, ol.content-list {
+  padding-left: 22px;
+  margin: 10px 0 14px;
+}
+ul.content-list li, ol.content-list li {
+  font-size: 15px;
+  line-height: 1.75;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+ul.content-list li::marker { color: var(--gold); }
+
+/* COMPARE BOX */
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0;
+}
+.compare-col {
+  border-radius: 10px;
+  padding: 18px;
+  border: 1px solid;
+}
+.compare-col.left { background: #eff6ff; border-color: #93c5fd; }
+.compare-col.right { background: #fef9ee; border-color: #fbbf24; }
+.compare-col h4 { font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+.compare-col.left h4 { color: #1d4ed8; }
+.compare-col.right h4 { color: #92400e; }
+.compare-col ul { padding-left: 16px; }
+.compare-col ul li { font-size: 13.5px; line-height: 1.6; margin-bottom: 5px; }
+
+/* TERM HIGHLIGHT */
+.term { font-weight: 700; color: var(--navy-light); }
+.highlight { background: linear-gradient(120deg, rgba(228,160,32,0.3) 0%, rgba(228,160,32,0.15) 100%); padding: 1px 4px; border-radius: 3px; }
+
+/* DIVIDER */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 40px 0;
+}
+
+/* HOFSTEDE TABLE */
+.hofstede-row {
+  display: flex;
+  align-items: start;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background: var(--white);
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.hofstede-num {
+  width: 36px; height: 36px; flex-shrink: 0;
+  background: var(--navy);
+  color: var(--gold);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 16px;
+}
+.hofstede-row h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.hofstede-row p { font-size: 13.5px; color: var(--text-light); margin-bottom: 0; line-height: 1.5; }
+
+/* EXAM SECTION */
+.exam-section {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border-radius: 16px;
+  padding: 36px 40px;
+  margin: 40px 0;
+}
+.exam-section h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: 26px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+.exam-q {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(228,160,32,0.3);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+.exam-q .q-num { color: var(--gold); font-weight: 700; font-size: 13px; margin-bottom: 4px; }
+.exam-q p { color: #e2e8f0; font-size: 15px; margin-bottom: 0; line-height: 1.6; }
+
+/* MEMORY TIPS */
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.memory-box {
+  background: linear-gradient(135deg, #fff7ed, #fef3c7);
+  border: 1px solid #fbbf24;
+  border-radius: 12px;
+  padding: 16px;
+}
+.memory-box .mem-icon { font-size: 24px; margin-bottom: 8px; }
+.memory-box h4 { font-size: 13px; font-weight: 700; color: #92400e; margin-bottom: 6px; }
+.memory-box p { font-size: 13px; color: #78350f; margin-bottom: 0; line-height: 1.5; }
+
+/* BACK TO TOP */
+#backTop {
+  position: fixed;
+  bottom: 30px; right: 30px;
+  width: 46px; height: 46px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: opacity 0.3s;
+  text-decoration: none;
+  z-index: 200;
+}
+#backTop.show { opacity: 1; }
+
+/* PROGRESS BAR */
+#progress-bar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), #f4c056);
+  width: 0%;
+  z-index: 300;
+  transition: width 0.1s;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  #sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+  #sidebar.open { transform: translateX(0); }
+  #main { margin-left: 0; }
+  .hero { padding: 40px 24px 36px; }
+  .hero h1 { font-size: 28px; }
+  .content { padding: 24px 24px 60px; }
+  .compare-grid { grid-template-columns: 1fr; }
+}
+
+/* CHAPTER HEADER COLORS */
+.ch-1 { border-color: #3182ce; }
+.ch-2 { border-color: #38a169; }
+.ch-3 { border-color: #d69e2e; }
+.ch-4 { border-color: #9f7aea; }
+.ch-5 { border-color: #e53e3e; }
+.ch-6 { border-color: #0d9488; }
+.ch-7 { border-color: #ed8936; }
+.ch-8 { border-color: #e63e9a; }
+
+.chapter-title.ch-1 { border-color: #3182ce; }
+.chapter-title.ch-2 { border-color: #38a169; }
+.chapter-title.ch-3 { border-color: #d69e2e; }
+.chapter-title.ch-4 { border-color: #9f7aea; }
+.chapter-title.ch-5 { border-color: #e53e3e; }
+.chapter-title.ch-6 { border-color: #0d9488; }
+.chapter-title.ch-7 { border-color: #ed8936; }
+.chapter-title.ch-8 { border-color: #e63e9a; }
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+</style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- SIDEBAR -->
+<nav id="sidebar">
+  <div class="sidebar-header">
+    <div class="course-code">Psyc 3066 — Key Notes</div>
+    <h2>Cross-Cultural Psychology</h2>
+    <div class="author">Dame Abera (PhD) · October 2024</div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 1 — Foundations</div>
+    <a class="nav-item" href="#ch1">Basic Concepts Overview</a>
+    <a class="nav-item" href="#s-culture">Culture Defined</a>
+    <a class="nav-item" href="#s-characteristics">Characteristics of Culture</a>
+    <a class="nav-item" href="#s-basic-terms">Key Terms (Ethnocentrism etc.)</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 2 — Transmission & Dimensions</div>
+    <a class="nav-item" href="#s-cultural-trans">Cultural Transmission</a>
+    <a class="nav-item" href="#s-enculturation">Enculturation & Socialization</a>
+    <a class="nav-item" href="#s-acculturation">Acculturation Strategies</a>
+    <a class="nav-item" href="#s-biological-trans">Biological Transmission</a>
+    <a class="nav-item" href="#s-hofstede">Hofstede's Dimensions</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 3 — Approaches</div>
+    <a class="nav-item" href="#ch3">Why Study Culture?</a>
+    <a class="nav-item" href="#s-indigenous">Indigenous Psychology</a>
+    <a class="nav-item" href="#s-cultural-psych">Cultural Psychology</a>
+    <a class="nav-item" href="#s-cross-psych">Cross-Cultural Psychology</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 4 — Goals & Assumptions</div>
+    <a class="nav-item" href="#s-goals">Three Goals</a>
+    <a class="nav-item" href="#s-assumptions">Two Assumptions</a>
+    <a class="nav-item" href="#s-disciplines">Related Disciplines</a>
+    <a class="nav-item" href="#s-applications">Applications</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 5 — Development</div>
+    <a class="nav-item" href="#ch5">Culture & Human Development</a>
+    <a class="nav-item" href="#s-ecocultural">Ecocultural Framework</a>
+    <a class="nav-item" href="#s-ecological">Ecological Systems (Bronfenbrenner)</a>
+    <a class="nav-item" href="#s-vygotsky">Sociocultural (Vygotsky)</a>
+    <a class="nav-item" href="#s-whiting">Behavioral-Setting Model</a>
+    <a class="nav-item" href="#s-niche">Developmental Niche</a>
+    <a class="nav-item" href="#s-ind-col">Individualism vs. Collectivism</a>
+    <a class="nav-item" href="#s-keller">Keller's Parenting Model</a>
+    <a class="nav-item" href="#s-kagit">Kagitcibasi's Model</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 6 — Self & Parenting</div>
+    <a class="nav-item" href="#s-self">Development of Self</a>
+    <a class="nav-item" href="#s-self-culture">Cultural Construction of Self</a>
+    <a class="nav-item" href="#s-parenting">Culture & Parenting</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 7 — Theory & Methods</div>
+    <a class="nav-item" href="#s-orientations">Theoretical Orientations</a>
+    <a class="nav-item" href="#s-qualitative">Qualitative Research</a>
+    <a class="nav-item" href="#s-quantitative">Quantitative Research</a>
+    <a class="nav-item" href="#s-equivalence">Equivalence</a>
+    <a class="nav-item" href="#s-bias">Bias Types</a>
+    <a class="nav-item" href="#s-meth-problems">Methodological Problems</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-group-title">Chapter 8 — Applied Topics</div>
+    <a class="nav-item" href="#s-social-behavior">Social Behavior</a>
+    <a class="nav-item" href="#s-personality">Personality</a>
+    <a class="nav-item" href="#s-cognition">Cognition</a>
+    <a class="nav-item" href="#s-language">Language</a>
+    <a class="nav-item" href="#s-emotion">Emotion</a>
+    <a class="nav-item" href="#s-perception">Perception</a>
+    <a class="nav-item" href="#s-health">Health Behaviors</a>
+    <a class="nav-item" href="#s-psychopathology">Psychopathology</a>
+  </div>
+
+  <div class="nav-section">
+    <a class="nav-item" href="#exam-prep">📝 Exam Preparation</a>
+    <a class="nav-item" href="#revision">📌 Full Revision Summary</a>
+  </div>
+
+  <div class="exam-badge">🎯 Study until you score 100%</div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main id="main">
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="hero-tag">Complete Study Guide</div>
+    <h1>Cross-Cultural <em>Psychology</em></h1>
+    <p class="hero-sub">A comprehensive, zero-to-expert study guide for Psyc 3066 covering every concept, definition, theory, and framework — with Amharic explanations and exam preparation.</p>
+    <div class="hero-meta">
+      <div class="meta-pill">📚 Psyc 3066</div>
+      <div class="meta-pill">✍️ Dame Abera (PhD), Associate Professor</div>
+      <div class="meta-pill">📅 October 2024</div>
+      <div class="meta-pill">🎓 Exam-Ready Format</div>
+    </div>
+  </div>
+
+  <div class="content">
+
+  <!-- ============================================================
+       CHAPTER 1 — FOUNDATIONS & BASIC CONCEPTS
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="ch1">
+    <div class="chapter-number">Chapter 1</div>
+    <h2 class="chapter-title ch-1">Foundations & Basic Concepts</h2>
+    <p>This chapter introduces the core vocabulary of cross-cultural psychology. Before anything else, we need to understand what "culture" means, and the related concepts that flow from it. Think of this as your vocabulary toolkit — without it, nothing in this course will make sense.</p>
+  </div>
+
+  <!-- CULTURE -->
+  <div class="chapter-block fade-in" id="s-culture">
+    <div class="section-title"><span class="icon">C</span> What Is Culture?</div>
+
+    <p>Culture is one of the most important and widely used concepts in social science. Two major definitions are used in this course:</p>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition 1 — Berry et al. (2002)</div>
+      <p><span class="term">Culture</span> is a set of <strong>attitudes, behaviors, and symbols</strong> shared by a large group of people and usually communicated from one generation to the next.</p>
+    </div>
+
+    <p>Let's break this definition down:</p>
+    <ul class="content-list">
+      <li><strong>Attitudes</strong> — These include beliefs (political, religious, moral), values, general knowledge, opinions, superstitions, and stereotypes. In simple terms: what people <em>think and believe</em>.</li>
+      <li><strong>Behaviors</strong> — These include norms, roles, customs, traditions, habits, practices, and fashions. In simple terms: what people <em>do</em>.</li>
+      <li><strong>Symbols</strong> — Objects, colors, sounds, slogans, buildings that represent ideas. Their meaning is assigned by people. For example, a cross symbolizes Christianity; a red color might symbolize danger in one culture but luck in another.</li>
+    </ul>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition 2 — Triandis et al. (1993)</div>
+      <p>Culture is defined in terms of <span class="term">objective/material</span> and <span class="term">subjective/non-material</span> characteristics that: (1) increase the odds of survival, (2) provide satisfaction for people sharing an environmental context, and (3) are shared via language.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🧱 Objective (Material) Elements</h4>
+        <p style="font-size:13px;color:#1d4ed8;margin-bottom:8px;">Tangible, physical, touchable things:</p>
+        <ul>
+          <li>Architecture & buildings</li>
+          <li>Food & methods of preparation</li>
+          <li>Clothing & fashion</li>
+          <li>Tools & transportation methods</li>
+          <li>Technology (manufactured products)</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>💭 Subjective (Non-Material) Elements</h4>
+        <p style="font-size:13px;color:#92400e;margin-bottom:8px;">Intangible, abstract human creations:</p>
+        <ul>
+          <li>Social practices and norms</li>
+          <li>Economic systems</li>
+          <li>Political systems</li>
+          <li>Religious practices and beliefs</li>
+          <li>Values and worldviews</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 በቀላል አማርኛ (Simple Amharic)</div>
+      <p>ባህል (Culture) ማለት — አንድ ትልቅ የሰዎች ቡድን የሚጋራቸው አስተሳሰቦች፣ ድርጊቶች እና ምልክቶች ናቸው። እነዚህ ከትውልድ ወደ ትውልድ ይተላለፋሉ። ለምሳሌ፡ የኢትዮጵያ ቡና ሥነ ሥርዓት፣ ሃይማኖታዊ ልምዶች፣ ወዘተ።</p>
+    </div>
+
+    <div class="sub-title">🔍 Low Context vs. High Context Culture</div>
+    <p>Anthropologist <strong>Edward Hall</strong> divided cultures based on how much meaning is conveyed by context versus explicit words:</p>
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>📢 Low Context Culture</h4>
+        <ul>
+          <li>Meaning is in the <strong>explicit words</strong> (what is said directly)</li>
+          <li>Little meaning comes from context</li>
+          <li>The message is encoded in a clear, specific code</li>
+          <li><strong>Examples:</strong> Germany, USA, Scandinavia</li>
+          <li>People say exactly what they mean</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🤫 High Context Culture</h4>
+        <ul>
+          <li>Meaning is in the <strong>context, environment, and relationships</strong></li>
+          <li>Less needs to be said explicitly</li>
+          <li>Meaning is shared and understood implicitly</li>
+          <li><strong>Examples:</strong> Japan, China, Middle East, Ethiopia</li>
+          <li>A lot is communicated through silence, gestures, and relationships</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-title">📍 Function of Culture</div>
+    <p>Culture serves as a <span class="highlight">road map</span> for both <strong>perceiving the world</strong> and <strong>interacting with the world</strong>. Without culture, people would have no shared framework for understanding each other or their environment.</p>
+  </div>
+
+  <!-- CHARACTERISTICS OF CULTURE -->
+  <div class="chapter-block fade-in" id="s-characteristics">
+    <div class="section-title"><span class="icon">★</span> Characteristics of Culture</div>
+    <p>Culture has seven key characteristics. Understanding these will help you explain WHY culture behaves the way it does:</p>
+
+    <div class="concept-grid">
+      <div class="concept-box">
+        <h4>1. Culture is LEARNED</h4>
+        <p>Not biological; not inherited. We learn it from families, peers, institutions, and media. The process is called <strong>enculturation</strong>.</p>
+      </div>
+      <div class="concept-box">
+        <h4>2. Culture is SHARED</h4>
+        <p>Because we share culture with group members, we can act appropriately and predict others' behavior. Culture is shared but NOT homogenous (not exactly the same for everyone).</p>
+      </div>
+      <div class="concept-box">
+        <h4>3. Culture is DYNAMIC</h4>
+        <p>Cultures interact, exchange ideas and symbols, and change. All cultures must change to adapt to their environment.</p>
+      </div>
+      <div class="concept-box">
+        <h4>4. Culture is ADAPTIVE</h4>
+        <p>Culture evolves through an evolutionary process that modifies social life to suit the natural environment.</p>
+      </div>
+      <div class="concept-box">
+        <h4>5. Culture is CUMULATIVE</h4>
+        <p>Knowledge and practices are passed from generation to generation. Useful knowledge stays; irrelevant practices fade out.</p>
+      </div>
+      <div class="concept-box">
+        <h4>6. Culture is TRANSMITTED</h4>
+        <p>Culture is passed on from one generation to the next (parents, teachers, stories, art).</p>
+      </div>
+      <div class="concept-box">
+        <h4>7. Culture is DIVERSE</h4>
+        <p>Each culture is different. We must consider unique social experiences, traditions, norms, and mores of each community.</p>
+      </div>
+    </div>
+
+    <div class="example-card">
+      <div class="card-label">🌍 Real-World Example</div>
+      <p>Why do Ethiopians eat injera, while Americans eat hamburgers? Because culture is <strong>learned</strong> — children learn food habits from their family. Why has mobile phone use become culturally widespread? Because culture is <strong>dynamic and adaptive</strong> — it changes with new environments.</p>
+    </div>
+  </div>
+
+  <!-- KEY TERMS -->
+  <div class="chapter-block fade-in" id="s-basic-terms">
+    <div class="section-title"><span class="icon">📌</span> Key Definitions</div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Ethnocentrism (Sumner, 1906)</div>
+      <p><span class="term">Ethnocentrism</span> is the tendency to use <strong>one's own group's standard as THE standard</strong> when judging other groups. It means viewing your own culture as the best and only proper way to behave. It leads to judging other cultures by the standards of your own culture.</p>
+    </div>
+    <div class="example-card">
+      <div class="card-label">📌 Example</div>
+      <p>An American saying "Eating with your hands is uncivilized" — judging an Ethiopian cultural practice using American standards. This is ethnocentrism.</p>
+    </div>
+    <div class="key-card">
+      <div class="card-label">💡 How to Reduce Ethnocentrism — Vincent Ruggiero's 3 Steps</div>
+      <p>1. <strong>Study the cultural context</strong> in which the action occurs. 2. <strong>Determine the circumstances</strong> of time, place, and condition surrounding it. 3. <strong>Learn the reasoning</strong> that underlies it and the moral value it reflects. All three steps require the ability to <em>take the role of the other</em> — to see things from the other person's perspective.</p>
+    </div>
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 Ethnocentrism በቀላል አማርኛ</div>
+      <p>ኢቶኖሴንትሪዝም ማለት — ራሴን ማዕከል አድርጌ ሌሎችን ሁሉ የምፈርድ ሰው ማለት ነው። "የኔ ባህል ምርጥ ነው፣ ሌሎቹ ትክክል አይደሉም" ብሎ ማሰብ ነው።</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Stereotype</div>
+      <p><span class="term">Stereotype</span> is a mental representation and a form of social categorization about specific individuals or a group. It is a thought or belief about specific types of individuals that may or may not accurately reflect reality.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Prejudice</div>
+      <p><span class="term">Prejudice</span> is a <strong>negative belief or feeling</strong> about a particular group of individuals. It is an attitude — mental and emotional.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Discrimination</div>
+      <p><span class="term">Discrimination</span> is a negative <strong>behaviour/action</strong> directed at members of a specific group. While prejudice is an attitude, discrimination is the <em>act</em>.</p>
+    </div>
+
+    <div class="key-card">
+      <div class="card-label">⚠️ Critical Distinction</div>
+      <p><strong>Stereotype</strong> = a thought/belief (could be neutral, positive, or negative). <strong>Prejudice</strong> = a <em>negative</em> feeling about a group. <strong>Discrimination</strong> = a <em>negative action</em> against a group. Stereotype → Prejudice → Discrimination is a common progression.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Psychological Universals</div>
+      <p><span class="term">Psychological universals</span> are traits, processes, dispositions, or functions that <strong>recur across cultures</strong>, with at least a subset of each population exhibiting the trait. These are things all humans share regardless of culture.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Cultural Competence</div>
+      <p><span class="term">Cultural Competence</span> is a set of congruent behaviors, attitudes, and policies that enable a system, organization, or professional to <strong>work effectively in cross-cultural situations</strong>.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Multiculturalism</div>
+      <p><span class="term">Multiculturalism</span> is an individual psychological and theoretical view that encourages recognition of <strong>equality for all cultural and national groups</strong> and promotes the idea that various cultural groups have the right to follow their own unique paths of development. It is rooted primarily in <strong>self-exploration leading to self-awareness</strong>.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Culture-Bound Syndromes</div>
+      <p><span class="term">Culture-bound syndromes</span> are groups of symptoms consistently occurring together in the context of a specific culture — symptoms unique to a particular cultural group or community. They are psychological/behavioral disorders that appear to be limited to specific societies.</p>
+    </div>
+
+    <div class="takeaway">
+      <h3>✦ Key Takeaways — Chapter 1</h3>
+      <ul>
+        <li>Culture = attitudes + behaviors + symbols shared by a group, passed through generations</li>
+        <li>Culture is learned (not genetic), shared, dynamic, adaptive, cumulative, transmitted, and diverse</li>
+        <li>Ethnocentrism = judging others by your own cultural standard</li>
+        <li>Stereotype = thought | Prejudice = negative feeling | Discrimination = negative action</li>
+        <li>Low context = meaning in words | High context = meaning in environment/relationships</li>
+        <li>Culture serves as a road map for perceiving and interacting with the world</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 2 — TRANSMISSION & DIMENSIONS
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="s-cultural-trans">
+    <div class="chapter-number">Chapter 2</div>
+    <h2 class="chapter-title ch-2">Cultural Transmission & Dimensions of Culture</h2>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Cultural Transmission</div>
+      <p><span class="term">Cultural Transmission</span> is the process by which cultural features of a population are <strong>transferred to its individual members</strong>. The cultural transmission theory (also called cultural learning theory) states that <em>all behavior is learned from the society or culture that surrounds a person</em>.</p>
+    </div>
+
+    <div class="sub-title">Three Forms of Cultural Transmission</div>
+    <p>Norms, values, behaviors and other psychological characteristics are passed on through various agencies (family, media, peers, church), often by formal instruction:</p>
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Direction</th>
+          <th>Who to Whom?</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Vertical Transmission</strong></td>
+          <td>↓ Parent → Child</td>
+          <td>Biological parent transmits to child</td>
+          <td>Parents teaching children religious practices</td>
+        </tr>
+        <tr>
+          <td><strong>Horizontal Transmission</strong></td>
+          <td>↔ Peer → Peer</td>
+          <td>Learning from peers during development</td>
+          <td>Children adopting slang from classmates</td>
+        </tr>
+        <tr>
+          <td><strong>Oblique Transmission</strong></td>
+          <td>↓ Non-related Adult → Child</td>
+          <td>Learning from other adults and institutions</td>
+          <td>Formal schooling, mentors, teachers</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ENCULTURATION & SOCIALIZATION -->
+  <div class="chapter-block fade-in" id="s-enculturation">
+    <div class="section-title"><span class="icon">E</span> Enculturation & Socialization</div>
+
+    <p>The three forms of cultural transmission involve two key processes:</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🎓 Enculturation</h4>
+        <ul>
+          <li>Learning what is contained in <strong>one's own culture</strong></li>
+          <li>A deliberate process of <strong>shaping and teaching</strong> the individual</li>
+          <li>Focuses on passing down the <em>content</em> of one's native culture</li>
+          <li>Example: Ethiopian children learning to eat injera, respect elders, celebrate Timkat</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>👶 Socialization</h4>
+        <ul>
+          <li>The process by which a child acquires <strong>skills, attitudes, and behaviors</strong> for successful adaptation</li>
+          <li>Through education, training, observation, and experience</li>
+          <li>Broader — includes both cultural content and social skills</li>
+          <li>Example: A child learning to say "please" and "thank you," following social rules</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 በቀላል አማርኛ</div>
+      <p>Enculturation (ኢንካልቸሬሽን) ማለት — ልጅ ስናሳድግ ባህሉን ማስተማር ነው። Socialization (ሶሻሊዜሽን) ደሞ ማህበረሰቡ ውስጥ ጠቃሚ ሰው እንዲሆን ማስተማር ነው። ሁለቱም ተዛማጅ ናቸው። ልዩነቱ EnculturationN ባህሉን ማስተማር ሲሆን Socialization ደሞ ማህበረሰቡ ውስጥ ምን ማድረግ እንዳለበት ማስተማር ነው።</p>
+    </div>
+  </div>
+
+  <!-- ACCULTURATION -->
+  <div class="chapter-block fade-in" id="s-acculturation">
+    <div class="section-title"><span class="icon">A</span> Acculturation & Strategies</div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Acculturation</div>
+      <p><span class="term">Acculturation</span> is a process in which members of one cultural group <strong>adopt the beliefs and behaviors of another group</strong>. This happens when cultures come into contact.</p>
+    </div>
+
+    <p>Four acculturation strategies describe how people navigate their home culture and a new (host) culture:</p>
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Strategy</th>
+          <th>Home Culture</th>
+          <th>Host Culture</th>
+          <th>Simple Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Integration</strong></td>
+          <td>✅ HIGH</td>
+          <td>✅ HIGH</td>
+          <td>Maintains both home and host culture identities — "I'm both Ethiopian AND part of the new culture"</td>
+        </tr>
+        <tr>
+          <td><strong>Separation</strong></td>
+          <td>✅ HIGH</td>
+          <td>❌ LOW</td>
+          <td>Keeps home culture; rejects host culture — "I stay Ethiopian only"</td>
+        </tr>
+        <tr>
+          <td><strong>Assimilation</strong></td>
+          <td>❌ LOW</td>
+          <td>✅ HIGH</td>
+          <td>Abandons home culture; adopts host culture — "I become fully American"</td>
+        </tr>
+        <tr>
+          <td><strong>Marginalisation</strong></td>
+          <td>❌ LOW</td>
+          <td>❌ LOW</td>
+          <td>Loses connection with BOTH cultures — feels lost, excluded from both</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="example-card">
+      <div class="card-label">🌍 Real-World Example</div>
+      <p>An Ethiopian student studying in the USA: <strong>Integration</strong> = celebrates Timkat AND Thanksgiving. <strong>Separation</strong> = only celebrates Ethiopian holidays. <strong>Assimilation</strong> = fully adopts American culture and abandons Ethiopian practices. <strong>Marginalisation</strong> = feels part of neither culture, socially isolated.</p>
+    </div>
+  </div>
+
+  <!-- BIOLOGICAL TRANSMISSION -->
+  <div class="chapter-block fade-in" id="s-biological-trans">
+    <div class="section-title"><span class="icon">🧬</span> Biological Transmission</div>
+    <p><span class="term">Biological transmission</span> refers to the <strong>transfer of genetic information from parents to their children</strong>. Through genetic mechanisms, certain features of a population are perpetuated over time across generations. This provides the <em>foundation for biological thinking about human behavior</em>. Each individual can be seen as representing a specific selection of genetic properties from the population's gene pool. Note: biological transmission is <em>distinct</em> from cultural transmission — genetics vs. learning.</p>
+  </div>
+
+  <!-- HOFSTEDE -->
+  <div class="chapter-block fade-in" id="s-hofstede">
+    <div class="section-title"><span class="icon">H</span> Hofstede's Model — Dimensions of Culture</div>
+    <p>Geert Hofstede developed a highly influential framework identifying <strong>five key dimensions</strong> along which cultures vary:</p>
+
+    <div class="hofstede-row">
+      <div class="hofstede-num">1</div>
+      <div>
+        <h4>Power Distance</h4>
+        <p>The extent to which <strong>less powerful members accept that power is unequally distributed</strong>. High power distance cultures (e.g., Ethiopia, Malaysia) accept hierarchy; low power distance cultures (e.g., Denmark) question authority and expect equality.</p>
+      </div>
+    </div>
+    <div class="hofstede-row">
+      <div class="hofstede-num">2</div>
+      <div>
+        <h4>Uncertainty Avoidance</h4>
+        <p><strong>Tolerance for ambiguity and uncertainty</strong>. High uncertainty avoidance cultures (e.g., Greece, Japan) prefer rules and certainty. Low uncertainty avoidance cultures (e.g., Singapore, Jamaica) are more comfortable with ambiguity.</p>
+      </div>
+    </div>
+    <div class="hofstede-row">
+      <div class="hofstede-num">3</div>
+      <div>
+        <h4>Individualism vs. Collectivism</h4>
+        <p>The <strong>degree to which people are integrated into groups</strong>. Individualistic cultures (USA, UK) value personal achievement. Collectivistic cultures (Ethiopia, China, Japan) value group harmony and family loyalty.</p>
+      </div>
+    </div>
+    <div class="hofstede-row">
+      <div class="hofstede-num">4</div>
+      <div>
+        <h4>Masculinity vs. Femininity</h4>
+        <p><strong>Distribution of values between genders</strong>. Masculine cultures (Japan, Germany) value competition, achievement, assertiveness. Feminine cultures (Sweden, Norway) value cooperation, quality of life, care for others.</p>
+      </div>
+    </div>
+    <div class="hofstede-row">
+      <div class="hofstede-num">5</div>
+      <div>
+        <h4>Long-term vs. Short-term Orientation</h4>
+        <p><strong>Focus on the future vs. the present or past</strong>. Long-term orientation (China, Japan) values persistence, thrift, and future planning. Short-term orientation (USA, Nigeria) values respect for tradition and fulfilling immediate obligations.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="takeaway">
+    <h3>✦ Key Takeaways — Chapter 2</h3>
+    <ul>
+      <li>Cultural transmission = how culture passes to individuals (vertical, horizontal, oblique)</li>
+      <li>Enculturation = learning own culture | Socialization = adapting to social requirements</li>
+      <li>Acculturation strategies: Integration (best outcome), Assimilation, Separation, Marginalisation (worst)</li>
+      <li>Biological transmission = genetic; Cultural transmission = learned</li>
+      <li>Hofstede's 5 dimensions: Power Distance, Uncertainty Avoidance, Individualism/Collectivism, Masculinity/Femininity, Long/Short-term Orientation</li>
+    </ul>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 3 — APPROACHES TO PSYCHOLOGY OF CULTURE
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="ch3">
+    <div class="chapter-number">Chapter 3</div>
+    <h2 class="chapter-title ch-3">Approaches to the Psychology of Culture</h2>
+    <p>There are <strong>three major approaches</strong> to studying culture in psychology. Understanding their differences is crucial for your exam:</p>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-indigenous">
+    <div class="section-title"><span class="icon">I</span> Indigenous Psychology</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Kim & Berry (1993)</div>
+      <p><span class="term">Indigenous Psychology</span> is the scientific study of human behavior or mind that is <strong>native</strong>, <strong>not transported from other regions</strong>, and <strong>designed for its people</strong>.</p>
+    </div>
+    <p>Key features of indigenous psychology:</p>
+    <ul class="content-list">
+      <li>Advocates examining knowledge, skills, and beliefs that people have about themselves</li>
+      <li>Studies these aspects in their <strong>natural contexts</strong> using <strong>locally developed tools</strong></li>
+      <li>Theories, concepts, and methods are developed to correspond with local psychological phenomena</li>
+      <li>Goal: Create a more rigorous, systematic, universal science that can be empirically verified</li>
+    </ul>
+
+    <p>Enrichez (1993) identified two starting points in indigenous psychology research:</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🌍→🏠 Indigenization from WITHOUT</h4>
+        <ul>
+          <li>Takes <strong>existing (Western) psychological theories</strong> and modifies them for the local cultural context</li>
+          <li>Example: the <em>derived etic approach</em></li>
+          <li>Assumes theory is NOT universal; adapts and verifies locally</li>
+          <li>Retains aspects verified across cultures as possible universals</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🏠 Indigenization from WITHIN</h4>
+        <ul>
+          <li>Theories, concepts, and methods are <strong>developed internally</strong></li>
+          <li>Indigenous information is considered the <strong>primary source of knowledge</strong></li>
+          <li>Builds from the ground up using local culture</li>
+          <li>More radical — completely culture-specific approach</li>
+        </ul>
+      </div>
+    </div>
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 Indigenous Psychology በቀላል አማርኛ</div>
+      <p>ኢንዲጂነስ ሳይኮሎጂ ማለት — የምንጠናው ሰዎቻችንን ናቸው፣ ስለዚህ ጥናቱም ሙሉ ለሙሉ ለእነሱ የሚሆን መሣሪያ ቁሳቁስ ተጠቅሞ መሥራት ይገባል ማለት ነው። ምዕራባዊ ሀሳቦችን እዚህ ቀጥታ ለቀቀን ቢሰሩ ያሳስታሉ ይላል።</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-cultural-psych">
+    <div class="section-title"><span class="icon">C</span> Cultural Psychology</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Cultural Psychology</div>
+      <p><span class="term">Cultural Psychology</span> is the scientific study of how <strong>culture influences or shapes human behavior</strong> (psychological functioning) in a meaningful way. It examines <strong>one culture at a time</strong> and studies how cultural processes modify psychological phenomena.</p>
+    </div>
+    <p>Cultural psychologists investigate how cultural influences affect the mind, and how the mind helps create cultural influences. It's described as a <span class="highlight">cyclic process</span>: the mind contributes to cultural behaviors, traditions, and beliefs, and those influences in turn affect the mind.</p>
+    <ul class="content-list">
+      <li>Focuses on what members of different communities <strong>think</strong> (know, want), <strong>feel</strong>, <strong>value</strong>, and <strong>do</strong></li>
+      <li>Does NOT compare cultures — examines one at a time</li>
+      <li>Culture is seen as <em>inside</em> the individual, not external to psychology</li>
+    </ul>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-cross-psych">
+    <div class="section-title"><span class="icon">X</span> Cross-Cultural Psychology</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Triandis (1980)</div>
+      <p><span class="term">Cross-Cultural Psychology</span> is the systematic study of behavior and experience as it: (1) occurs in different cultures, (2) is influenced by culture, or (3) results in changes in existing cultures. It explores similarities AND differences in thinking and behavior between individuals from different cultures.</p>
+    </div>
+    <p>Cross-cultural psychology examines both:</p>
+    <ul class="content-list">
+      <li><strong>Psychological diversity</strong> — the underlying reasons for cultural differences</li>
+      <li><strong>Psychological universals</strong> — traits and behaviors that are the same across all cultures</li>
+    </ul>
+
+    <div class="key-card">
+      <div class="card-label">⚠️ CRITICAL DISTINCTION — Cultural vs. Cross-Cultural Psychology</div>
+      <p><strong>Cultural Psychology</strong> seeks to discover meaningful links between a culture and the psychology of individuals in that culture (one culture at a time). <strong>Cross-Cultural Psychology</strong> examines whether psychological phenomena are the same OR different ACROSS cultures (comparison between cultures). Simply: Cultural = deep dive into ONE culture; Cross-Cultural = COMPARING multiple cultures.</p>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 4 — GOALS, ASSUMPTIONS & APPLICATIONS
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="s-goals">
+    <div class="chapter-number">Chapter 4</div>
+    <h2 class="chapter-title ch-4">Goals, Assumptions & Applications</h2>
+
+    <div class="section-title"><span class="icon">G</span> Three Goals of Cross-Cultural Psychology</div>
+
+    <div class="hofstede-row">
+      <div class="hofstede-num">1</div>
+      <div>
+        <h4>Transport and Test (Imposed Etic)</h4>
+        <p><strong>Goal:</strong> Take current psychological knowledge (developed in the West) and test whether it applies in other cultures. This corresponds to the <em>imposed etic</em> stage — testing Western models for generalizability and cultural validity. Methods tend to be top-down and Western in origin (lab-based, empirical).</p>
+      </div>
+    </div>
+
+    <div class="hofstede-row">
+      <div class="hofstede-num">2</div>
+      <div>
+        <h4>Explore and Discover (Emic / Indigenous)</h4>
+        <p><strong>Goal:</strong> Explore other cultures to discover <strong>psychological variations not present in one's own limited cultural experience</strong>. This corresponds to the <em>indigenous psychology</em> (emic) stage. Uses a bottom-up, culture-specific approach to discover what is unique about each culture.</p>
+      </div>
+    </div>
+
+    <div class="hofstede-row">
+      <div class="hofstede-num">3</div>
+      <div>
+        <h4>Integrate and Universalize (Derived Etic)</h4>
+        <p><strong>Goal:</strong> Integrate findings from Goals 1 and 2 to generate a more <strong>universally valid psychology</strong> — one that holds across all human cultures (<em>panhuman validity</em>). This is the <em>derived etic</em> approach. Integrates culture into theories and measures to contribute to a truly universal psychology.</p>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <div class="card-label">📌 Memory Tip</div>
+      <p>These three goals have an implicit temporal order: First TEST (Goal 1), then EXPLORE (Goal 2), then INTEGRATE (Goal 3). Think: <strong>T-E-I</strong> = Test → Explore → Integrate.</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-assumptions">
+    <div class="section-title"><span class="icon">A</span> Two Assumptions of Cross-Cultural Psychology</div>
+
+    <div class="def-card">
+      <div class="card-label">Assumption 1 — PSYCHIC UNITY</div>
+      <p>Despite outward appearances, human diversity is <strong>only skin deep</strong>. All humans share the same underlying psychic structures (mind, memory capacity, perceptual processes). Cultural differences are real but limited by universal psychological capacities. The cross-cultural psychologist's job is to determine: how much behavior is due to <em>psychic unity (universals)</em> vs. <em>cultural background (variations)</em>.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">Assumption 2 — CULTURAL EQUIVALENCE</div>
+      <p>Cross-cultural research is <em>quasi-experimental</em>: two groups of participants (from different cultures) are tested under equivalent conditions, with culture as the Independent Variable (IV). Two kinds of equivalence are required: (1) equivalent <strong>testing conditions</strong> for all participants; (2) participants drawn from <strong>equivalent populations</strong> (matched on age, gender, income, literacy).</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-disciplines">
+    <div class="section-title"><span class="icon">🔗</span> Relationship with Other Disciplines</div>
+    <p>Cross-cultural psychology is related to <strong>population-level disciplines</strong> (anthropology, biology, ecology, linguistics, sociology) that describe and analyze features of whole populations. The field incorporates the <em>characteristic domains of psychology</em> (development, social behaviors, personality, cognition, language, emotion, perception) concerned with individual-level phenomena. Cross-cultural psychology attempts to <span class="highlight">link population-level and individual-level analysis</span> to provide insight into individual behavior as it relates to population-level phenomena.</p>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-applications">
+    <div class="section-title"><span class="icon">🌐</span> Applications of Cross-Cultural Understanding</div>
+
+    <div class="sub-title">1. Workplace / Human Resource Development (HRD)</div>
+    <p>In today's interconnected world, <span class="term">Cross-Cultural Competence (CCC)</span> in HRD is indispensable. Strategies include:</p>
+    <ul class="content-list">
+      <li><strong>Cultural awareness training</strong> — educating employees about cultural norms, values, and communication styles</li>
+      <li><strong>Diversity and inclusion policies</strong> — affinity groups, inclusive leadership development</li>
+      <li><strong>Multilingual communication</strong> — translation services, cross-cultural communication training</li>
+    </ul>
+
+    <div class="sub-title">2. Therapy / Counseling Settings</div>
+    <p>Counselors who differ from clients in ethnicity, culture, sex roles, age, or social class have <em>less</em> potential for constructive change. More similar counselors have <em>greater</em> potential. Key principles:</p>
+    <ul class="content-list">
+      <li>Understand the client's <strong>world view</strong> and philosophical assumptions</li>
+      <li>Practice <strong>cultural relativity and relative objectivity</strong></li>
+      <li>Understand your own cultural heritage BEFORE trying to understand others</li>
+      <li>Avoid making negative judgments about client's values and behaviors based on cultural differences</li>
+    </ul>
+
+    <div class="sub-title">3. Educational Settings</div>
+    <p>Cultural competence in education aims to create inclusive learning environments:</p>
+    <ul class="content-list">
+      <li><strong>Culturally responsive teaching</strong> — incorporating culturally relevant content and perspectives</li>
+      <li><strong>Professional development</strong> — training educators on diversity and unconscious biases</li>
+      <li><strong>Community partnerships</strong> — engaging families from diverse backgrounds</li>
+      <li><strong>Technology</strong> — virtual exchange programs, multicultural digital resources</li>
+    </ul>
+
+    <div class="sub-title">4. Health Settings</div>
+    <p>Cultural understanding is critical for health because:</p>
+    <ul class="content-list">
+      <li>It shows the relative nature of values we assume to be universal</li>
+      <li>It allows understanding of interrelated determinants (socioeconomic status, gender, religion)</li>
+      <li>It offers new models of care beyond just biology and medicine</li>
+      <li>Cultural understanding can be a source of <strong>health resilience</strong></li>
+      <li>It is critical for <strong>health equity</strong> — ensuring equal distribution of health resources</li>
+    </ul>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 5 — CULTURE & HUMAN DEVELOPMENT
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="ch5">
+    <div class="chapter-number">Chapter 5</div>
+    <h2 class="chapter-title ch-5">Culture & Human Development</h2>
+
+    <p>Humans are cultural beings. We learn to communicate and understand our world through the context of our languages, traditions, behaviors, beliefs, and values. <strong>Cultural perspectives influence how we parent, how we understand children, and how we teach them new skills.</strong></p>
+
+    <p>In human history, there have been <span class="highlight">three major ecological adaptations</span>:</p>
+    <div class="concept-grid">
+      <div class="concept-box">
+        <h4>1. Hunting & Gathering</h4>
+        <p>Earliest adaptation; emphasizes spatial awareness, group cooperation, tracking skills</p>
+      </div>
+      <div class="concept-box">
+        <h4>2. Agriculture</h4>
+        <p>Emphasizes planning, resource management, community interdependence, conservation</p>
+      </div>
+      <div class="concept-box">
+        <h4>3. Commerce / Technology</h4>
+        <p>Modern adaptation; emphasizes advanced technology, abstract reasoning, global connectivity</p>
+      </div>
+    </div>
+    <p>Each ecology emphasizes a different set of skills, different developmental pathways, and different processes of socialization or cultural transmission.</p>
+
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 በቀላል አማርኛ</div>
+      <p>ልጅ ማሳደግ ከባህል ጋር ቀጥተኛ ግኝት አለው። ለምሳሌ፡ አርሶ አደር ቤተሰብ ልጁን ሲያሳድግ ከከተማ ቤተሰብ ልጅ አስተዳደር የተለየ ሊሆን ይችላል። ባህሉ ልጁ ምን ዓይነት ሰው እንዲሆን የሚፈለጉ ዓይነቶቹን ይወስናል።</p>
+    </div>
+  </div>
+
+  <!-- ECOCULTURAL FRAMEWORK -->
+  <div class="chapter-block fade-in" id="s-ecocultural">
+    <div class="section-title"><span class="icon">🌍</span> Ecocultural Framework (Berry)</div>
+    <div class="def-card">
+      <div class="card-label">📖 Berry (1976, 2001)</div>
+      <p>The <span class="term">Ecocultural Framework</span> proposes to account for human psychological diversity by taking into account two fundamental sources of influence: <strong>ecological</strong> and <strong>sociopolitical</strong> contexts, and a set of variables that link these to psychological characteristics.</p>
+    </div>
+    <p>Five main features of the ecocultural model:</p>
+    <ul class="content-list">
+      <li><strong>Ecological context</strong> — the natural environment (climate, resources, terrain)</li>
+      <li><strong>Sociopolitical context</strong> — political and social organization</li>
+      <li><strong>Population adaptations</strong> — both cultural AND biological</li>
+      <li><strong>Transmission variables</strong> — enculturation, socialization, genetics, acculturation</li>
+      <li><strong>Behavioral outcomes</strong> — the resulting psychological characteristics</li>
+    </ul>
+    <div class="key-card">
+      <div class="card-label">⚠️ Problem with the Ecocultural Model</div>
+      <p>A major problem is the assumption that relationships between context and developmental outcomes are <strong>unidirectional</strong> (one way: culture → child behavior). In reality, the relationship is bidirectional — children also influence their cultural context.</p>
+    </div>
+  </div>
+
+  <!-- ECOLOGICAL SYSTEMS MODEL -->
+  <div class="chapter-block fade-in" id="s-ecological">
+    <div class="section-title"><span class="icon">⭕</span> Ecological Systems Theory (Bronfenbrenner)</div>
+    <p>Bronfenbrenner's theory takes the <strong>developing person as a focal point</strong> and views the individual as functioning within <em>multiple, nested systems</em> with multidirectional interaction:</p>
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>System Level</th>
+          <th>What It Includes</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Microsystem</strong></td>
+          <td>Contexts child directly inhabits (family, classroom, peer groups, neighborhood)</td>
+          <td>Child interacts with parents, teachers, classmates</td>
+        </tr>
+        <tr>
+          <td><strong>Mesosystem</strong></td>
+          <td>Interrelations BETWEEN microsystems</td>
+          <td>Relationship between child's family and school</td>
+        </tr>
+        <tr>
+          <td><strong>Exosystem</strong></td>
+          <td>Contexts NOT inhabited by child but affecting them</td>
+          <td>Parent's workplace, school board decisions, media</td>
+        </tr>
+        <tr>
+          <td><strong>Macrosystem</strong></td>
+          <td>Broad societal characteristics (values, beliefs, culture, laws)</td>
+          <td>Gender equality beliefs, cultural norms of a society</td>
+        </tr>
+        <tr>
+          <td><strong>Chronosystem</strong></td>
+          <td>Changes over time in both child and environment</td>
+          <td>Technology (phones/computers) added to the model today</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="example-card">
+      <div class="card-label">🌍 Example — Ethiopian Child</div>
+      <p>A child in Addis Ababa: <strong>Microsystem</strong> = family, Kebele school, neighborhood friends. <strong>Mesosystem</strong> = parent-teacher meetings. <strong>Exosystem</strong> = father's work hours affecting time with child. <strong>Macrosystem</strong> = Ethiopian values of respecting elders, collectivism. <strong>Chronosystem</strong> = increasing technology access changing social interactions.</p>
+    </div>
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 Bronfenbrenner በቀላል አማርኛ</div>
+      <p>ብሮንፈንብሬነር ልጅ ሲያድግ ብዙ ደረጃ ያላቸው ዙሪያ (circle) ያሉት ቅርፅ እንዳለ ያስባል። ቀጥታ ሚያሳድጉት (ቤተሰብ፣ ትምህርት ቤት) = ማይክሮሲስተም። ሰፋ ያለ ደረጃ (ማህበረሰብ፣ ህጎች) = ማክሮሲስተም። ሁሉም ደረጃዎች ልጁን ይነካናሉ፣ ልጁም ደረጃዎቹን ይነካቸዋል።</p>
+    </div>
+  </div>
+
+  <!-- VYGOTSKY -->
+  <div class="chapter-block fade-in" id="s-vygotsky">
+    <div class="section-title"><span class="icon">V</span> Sociocultural Perspective (Vygotsky)</div>
+    <p>Lev Vygotsky (1896–1934), a Russian psychologist, developed a <strong>cultural-historical framework</strong> describing the connection between culture and human development.</p>
+
+    <div class="def-card">
+      <div class="card-label">📖 Core Idea — Vygotsky</div>
+      <p>Development is understood as <span class="term">guided participation in cultural activity</span>. The structure and development of human psychological processes emerge through <strong>culturally mediated, historically developing, practical activity</strong>.</p>
+    </div>
+
+    <p>Three major components:</p>
+    <ul class="content-list">
+      <li><strong>Cultural tools (artifacts) mediate individual actions</strong> — these include not only tangible objects (computers) but also language, knowledge, and practices. When children perform a task, they use cultural tools.</li>
+      <li><strong>Children must relearn cultural tools each generation</strong> — this applies to language and all other artifacts.</li>
+      <li><strong>Everyday activities and social interactions are essential for learning</strong> — learning is inherently cultural; children gain skills through activities with more skilled individuals (parents, teachers, older peers).</li>
+    </ul>
+
+    <div class="def-card">
+      <div class="card-label">📖 Zone of Proximal Development (ZPD)</div>
+      <p>The <span class="term">ZPD</span> refers to processes being developed but not yet fully mature. The zone between what a child can do <em>alone</em> vs. what they can do <em>with guidance</em>. Children gain mastery through: (1) individual activity (play, imagination), and (2) <strong>guidance from others</strong> — called <em>apprenticeship</em>. This form of guided learning is a central topic in cultural psychology.</p>
+    </div>
+
+    <div class="example-card">
+      <div class="card-label">🌍 Example — ZPD in Action</div>
+      <p>A child cannot read alone (Zone 1 — what they can't do alone). With a parent reading alongside and pointing at words, the child begins to read (Zone 2 — ZPD). Eventually, the child reads independently (Zone 3 — mastered). The parent's guidance is <em>scaffolding</em> within the ZPD.</p>
+    </div>
+  </div>
+
+  <!-- BEHAVIORAL SETTING MODEL -->
+  <div class="chapter-block fade-in" id="s-whiting">
+    <div class="section-title"><span class="icon">W</span> Behavioral-Setting Model (Whiting & Whiting)</div>
+    <p>The behavioral-setting (or <span class="term">activity-setting</span>) model by John and Beatrice Whiting argues that children learn culture by participating in <strong>interactions in settings</strong> and <strong>engaging in specific tasks</strong> with particular individuals.</p>
+    <ul class="content-list">
+      <li>Cultural rules define: <em>who is in the setting</em>, <em>what tasks are performed</em>, and the <em>meaning of activities</em></li>
+      <li>Settings are determined by <strong>ecological parameters</strong> (economy, physical environment) and <strong>cultural beliefs</strong></li>
+      <li>Repeated, reinforced settings provide multiple opportunities to practice new behaviors, observe models, and get feedback</li>
+      <li>Caregivers have the greatest impact by <strong>assigning children to activity settings</strong> — e.g., sending children to school puts them in settings with non-kin peers</li>
+    </ul>
+  </div>
+
+  <!-- DEVELOPMENTAL NICHE -->
+  <div class="chapter-block fade-in" id="s-niche">
+    <div class="section-title"><span class="icon">N</span> Developmental Niche (Super & Harkness)</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Developmental Niche</div>
+      <p>The <span class="term">Developmental Niche</span> is a theoretical framework for understanding and analyzing how culture shapes child development, consisting of <strong>three interacting subsystems</strong>.</p>
+    </div>
+
+    <div class="concept-grid">
+      <div class="concept-box">
+        <h4>1. Physical & Social Settings</h4>
+        <p>Who is present, what affordances exist in the physical space, living arrangements, schedule</p>
+      </div>
+      <div class="concept-box">
+        <h4>2. Customs & Child-Rearing Practices</h4>
+        <p>Inherited and adapted ways of nurturing, educating, entertaining, protecting the child</p>
+      </div>
+      <div class="concept-box">
+        <h4>3. Caretaker Psychology</h4>
+        <p><strong>Parental ethnotheories</strong> — cultural models of parenting and child development held by parents. Often implicit, taken-for-granted ideas about how to raise children.</p>
+      </div>
+    </div>
+
+    <p>A key concept is <span class="term">contemporary redundancy</span> — the quality of providing multiple opportunities to learn the same things, reinforcing lessons across different settings and stages of development.</p>
+
+    <p><strong>Two overarching principles:</strong></p>
+    <ul class="content-list">
+      <li>A child's environment is organized in a <strong>non-arbitrary manner</strong> as part of a cultural system</li>
+      <li>The child's own <strong>disposition</strong> (temperament, skills, potential) affects the process of development</li>
+    </ul>
+  </div>
+
+  <!-- INDIVIDUALISM & COLLECTIVISM -->
+  <div class="chapter-block fade-in" id="s-ind-col">
+    <div class="section-title"><span class="icon">I</span> Individualism & Collectivism (Triandis)</div>
+    <p>Growing from Hofstede's 1980 study, Triandis (1995) suggested:</p>
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🙋 Individualism</h4>
+        <ul>
+          <li>Associated with <strong>independence of the self</strong></li>
+          <li>Values: autonomy, individual goals, self-reliance, personal achievement</li>
+          <li>Personal uniqueness and expression are emphasized</li>
+          <li>Common in: USA, Western Europe, Australia</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>👥 Collectivism</h4>
+        <ul>
+          <li>Associated with <strong>interdependence of the self</strong></li>
+          <li>Values: social embeddedness, communal goals, social duties, group harmony</li>
+          <li>Conformity to the group; less emphasis on personal uniqueness</li>
+          <li>Common in: Ethiopia, China, Japan, Latin America</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- KELLER -->
+  <div class="chapter-block fade-in" id="s-keller">
+    <div class="section-title"><span class="icon">K</span> Cultural Model of Parenting (Keller)</div>
+    <p>Keller's model is rooted in the idea that psychological processes are tied to cultural and socioeconomic demands. Key concepts:</p>
+    <ul class="content-list">
+      <li><strong>Open genetic programs</strong> — from birth, humans are oriented by predispositions allowing experiences that construct a modal conception of self</li>
+      <li>Cultural models of <em>independence</em>, <em>interdependence</em>, or <em>autonomy-relatedness</em> influence parenting goals</li>
+      <li>Two contrasting modes of care: (1) Non-Western = <strong>multiple social environments</strong> (shared caregiving, co-active attention); (2) Western, urban = <strong>dyadic</strong> (one-on-one) interaction, unique attention</li>
+      <li>Socialization trajectories lead to either <strong>autonomous/independent selves</strong> or <strong>interdependent selves</strong></li>
+    </ul>
+  </div>
+
+  <!-- KAGITCIBASI -->
+  <div class="chapter-block fade-in" id="s-kagit">
+    <div class="section-title"><span class="icon">Ğ</span> Model of Family Change (Kağıtçıbaşı)</div>
+    <p>Kağıtçıbaşı criticized Triandis's and Markus and Kitayama's models for failing to capture the <em>true heterogeneity of cultural groups</em> and for not addressing <strong>ecological contributions</strong> or changes from globalization.</p>
+    <p>She proposed a third cultural construct: <span class="term">Autonomy-Relatedness</span> — a family model that promotes both:</p>
+    <ul class="content-list">
+      <li><strong>Autonomous orientation</strong> — regarding material goods (independence in economic matters)</li>
+      <li><strong>Psychological interdependence</strong> — strong emotional bonds within the family</li>
+    </ul>
+    <p>This model explains families in developing countries moving from rural to urban areas: material interdependence decreases (less need to work together for survival), but <em>psychological/emotional interdependence</em> continues to be valued.</p>
+  </div>
+
+  <div class="takeaway">
+    <h3>✦ Key Takeaways — Chapter 5</h3>
+    <ul>
+      <li>Berry's Ecocultural Framework: ecology + sociopolitical context → cultural adaptation → behavior</li>
+      <li>Bronfenbrenner: 5 nested systems (Micro → Meso → Exo → Macro → Chrono)</li>
+      <li>Vygotsky: ZPD = zone between what child can do alone vs. with guidance; cultural tools mediate learning</li>
+      <li>Developmental Niche (Super & Harkness): 3 subsystems = physical settings + customs + parental ethnotheories</li>
+      <li>Keller: Parenting goals differ by culture — individualist cultures → independence; collectivist → interdependence</li>
+      <li>Kagitcibasi: Autonomy-relatedness is a third model for developing countries</li>
+    </ul>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 6 — CULTURE & SELF
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="s-self">
+    <div class="chapter-number">Chapter 6</div>
+    <h2 class="chapter-title ch-6">Culture & the Construction of Self</h2>
+
+    <div class="section-title"><span class="icon">👤</span> Development of Self</div>
+    <p>The self is a person's distinct identity developed through social interaction. According to <strong>William James</strong>, the self has two fundamental aspects:</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>The I-Self (Subject)</h4>
+        <ul>
+          <li>The active <strong>knower and experiencer</strong></li>
+          <li>Responsible for constructing the Me-Self</li>
+          <li>Also called the <strong>existential self</strong> (Lewis & Brooks-Gunn)</li>
+          <li>Awareness that one exists as a separate entity from others</li>
+          <li>Entails: awareness of internal states, sense of personal agency, continuity over time</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>The Me-Self (Object)</h4>
+        <ul>
+          <li>The self as <strong>objectively known</strong></li>
+          <li>Three components: <strong>Material Me</strong> (body, possessions, family), <strong>Social Me</strong> (how others recognize you), <strong>Spiritual Me</strong> (consciousness, inner dispositions)</li>
+          <li>Contains multiple dimensions of personal characteristics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-title">Ulric Neisser's Five Types of Self</div>
+    <table class="styled-table">
+      <thead>
+        <tr><th>Type</th><th>Description</th><th>When Develops</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ecological Self</strong></td>
+          <td>Self perceived in relation to the physical environment; based on perception and personal agency; specified by kinetic/optical information</td>
+          <td>Present at or near birth</td>
+        </tr>
+        <tr>
+          <td><strong>Interpersonal Self</strong></td>
+          <td>Self engaged in immediate social interaction; requires intersubjectivity (meshing of actions between partners); emotional rapport</td>
+          <td>Very early infancy</td>
+        </tr>
+        <tr>
+          <td><strong>Private Self</strong></td>
+          <td>Reflective awareness that one's conscious experiences are only accessible to oneself; recognition of the privacy of mental life</td>
+          <td>Preschool years (~age 3)</td>
+        </tr>
+        <tr>
+          <td><strong>Extended Self</strong></td>
+          <td>Built on autobiographical memory — memory of significant personal experiences; creates a self located in the past and future</td>
+          <td>Early childhood onwards</td>
+        </tr>
+        <tr>
+          <td><strong>Conceptual Self</strong></td>
+          <td>Self-concept — conceptual representations of who we are: body, mind, traits, social roles. Shaped by social interactions. Holds all other selves together in a coherent theory</td>
+          <td>Developed through social learning</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-self-culture">
+    <div class="section-title"><span class="icon">🌐</span> Cultural Construction of Self (Markus & Kitayama)</div>
+    <p>Markus and Kitayama (1991) proposed that cultural differences can be explained by how individuals <span class="highlight">construe the self as either independent or interdependent</span>:</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🧍 Independent Self-Construal</h4>
+        <ul>
+          <li>Autonomous; defined by <strong>internal attributes</strong></li>
+          <li>NOT defined by relationships with others</li>
+          <li>Focus on maintaining <strong>boundaries</strong> between self and others</li>
+          <li>Appraising relationships for advantages/disadvantages</li>
+          <li>Common in: Western, individualist cultures (USA, UK)</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🤝 Interdependent Self-Construal</h4>
+        <ul>
+          <li>Construed as <strong>interconnected with others</strong></li>
+          <li>Actions are contingent on others' thoughts and feelings</li>
+          <li>Motivated to maintain relationships</li>
+          <li>Focus on being <strong>attuned to feelings of others</strong></li>
+          <li>Common in: East Asian, African, Latin American cultures</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="key-card">
+      <div class="card-label">💡 Key Concept — Kagitcibasi's Autonomous-Relational Self</div>
+      <p>Kagitcibasi proposed a third type: the <span class="term">autonomous-relational self</span>, where BOTH independent AND interdependent selves are highly salient. This is adaptive in contexts like the immigrant experience, where the host culture values individualism while the home culture values collectivism.</p>
+    </div>
+
+    <div class="teal-card">
+      <div class="card-label">🔍 Triandis's Three Aspects of Self</div>
+      <p>Triandis (1989) examined three aspects of the self within three cultural dimensions: <strong>Private self</strong> (personal characteristics), <strong>Public self</strong> (how others see us), and <strong>Collective self</strong> (self in relation to in-groups). These vary across individualism-collectivism, tightness-looseness, and cultural complexity.</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-parenting">
+    <div class="section-title"><span class="icon">👪</span> Culture & Parenting</div>
+    <p>Parents organize their caregiving according to culturally constructed beliefs. Culture influences parenting through:</p>
+    <ul class="content-list">
+      <li><strong>Physical and social settings</strong> — daily schedule, living space, childcare customs, schooling, family leave</li>
+      <li><strong>Historical customs of child-rearing</strong> — self-care tasks, discipline expectations, sleep arrangements, gender roles</li>
+    </ul>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🗽 Autonomy/Independence-Valuing Cultures</h4>
+        <p style="font-size:12px;color:#1d4ed8;margin-bottom:8px;">Parents tend to:</p>
+        <ul>
+          <li>Be more physically affectionate</li>
+          <li>Talk more openly about their feelings for the child</li>
+          <li>Interact more with babies</li>
+          <li>Encourage imaginative, child-led play</li>
+          <li>Value initiative and tolerate lack of self-control</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🤝 Interdependence-Valuing Cultures</h4>
+        <p style="font-size:12px;color:#92400e;margin-bottom:8px;">Parents tend to:</p>
+        <ul>
+          <li>Not show emotion or share feelings openly</li>
+          <li>Show love through actions, not words</li>
+          <li>Help children with self-care tasks (feeding, dressing)</li>
+          <li>Value self-control above all</li>
+          <li>Be more directive in play</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 7 — THEORETICAL ORIENTATIONS & METHODS
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="s-orientations">
+    <div class="chapter-number">Chapter 7</div>
+    <h2 class="chapter-title ch-7">Theoretical Orientations & Research Methods</h2>
+
+    <div class="section-title"><span class="icon">🔺</span> Emic-Etic Distinction & Three Orientations</div>
+    <p>The <span class="term">emic-etic distinction</span> is foundational in cross-cultural psychology. It relates to how culture is approached in research:</p>
+
+    <table class="styled-table">
+      <thead>
+        <tr><th>Approach</th><th>Perspective</th><th>Orientation</th><th>Method</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Imposed Etic</strong></td>
+          <td>Outsider's view</td>
+          <td>Absolutism</td>
+          <td>Use Western frameworks without modification; starting point for comparative research</td>
+        </tr>
+        <tr>
+          <td><strong>Emic</strong></td>
+          <td>Insider's view</td>
+          <td>Relativism</td>
+          <td>Explore psychological phenomena in local cultural terms; culture-specific meanings</td>
+        </tr>
+        <tr>
+          <td><strong>Derived Etic</strong></td>
+          <td>Comparative/Universal</td>
+          <td>Universalism</td>
+          <td>Derive universals from comparing many emic studies; cautious cross-cultural comparisons</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-title">The Three Theoretical Orientations</div>
+
+    <div class="def-card">
+      <div class="card-label">📖 1. Absolutism</div>
+      <p>Assumes psychological phenomena are basically the <strong>same (qualitatively) in all cultures</strong>. Culture plays little or no role in the meaning or display of human characteristics. Uses standard instruments with simple linguistic translation. Resembles the <em>imposed etic</em> approach. Problem: ignores cultural differences.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 2. Relativism</div>
+      <p>Assumes <strong>all human behavior is culturally patterned</strong>. Seeks to avoid ethnocentrism by understanding people in their OWN contexts. Uses values and meanings that the cultural group gives to phenomena. Never makes cross-cultural comparisons (judged as problematic and ethnocentric). Resembles the <em>emic approach</em>.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 3. Universalism (THE PREFERRED POSITION)</div>
+      <p>Lies between absolutism and relativism. Assumes <strong>basic human characteristics are common to all people</strong> (psychological givens), BUT culture influences their development and display. Assessments are based on the presumed underlying process but measured in culturally meaningful versions. Resembles the <em>derived etic approach</em>. Makes comparisons cautiously with appropriate safeguards.</p>
+    </div>
+
+    <div class="note-card">
+      <div class="card-label">⚠️ Common Confusion</div>
+      <p>Universalism ≠ Absolutism. Universalism <em>accepts culture</em> as a source of human variety; Absolutism <em>dismisses culture</em>. Universalism allows discovery of BOTH similarities AND differences; Absolutism assumes only similarities.</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-qualitative">
+    <div class="section-title"><span class="icon">Q</span> Qualitative Research Tradition</div>
+    <p>Qualitative research is conducted primarily in <strong>natural settings</strong> where participants carry out daily activities. It aims to detect and describe illicit or unspoken aspects of culture, hidden rules, and contexts difficult to measure quantitatively.</p>
+
+    <p>Use qualitative procedures when:</p>
+    <ul class="content-list">
+      <li>Phenomena are <strong>difficult to measure</strong> (dreams, pictures, drawings, songs)</li>
+      <li>Subjects for whom standardized measures are <strong>not suited</strong> (illiterate participants)</li>
+      <li>Variables that are <strong>not completely defined</strong> in many cultures (sexual harassment, mental illness)</li>
+    </ul>
+
+    <div class="key-card">
+      <div class="card-label">💡 Psycho-Biographical Research</div>
+      <p>An in-depth analysis of particular individuals (outstanding persons, celebrities, leaders) from different cultures. Evidence collected from diaries, speeches, letters, memoirs, interviews, and witnesses' accounts. Provides a detailed picture of how behavior is formed and transformed under certain cultural conditions.</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-quantitative">
+    <div class="section-title"><span class="icon">📊</span> Quantitative Research & Cross-Cultural Comparisons</div>
+    <p>Quantitative research involves <strong>measurement of aspects of human activity</strong> from a comparative perspective. Variables must be studied empirically (through observation, not intuition or belief). Most common data: measures of central tendency.</p>
+
+    <p>Cross-cultural comparisons are the foundation of cross-cultural psychology — searching for similarities AND differences. Two or more cultural groups are compared on psychological variables (intelligence, emotion, personality, perception, motivation, memory, psychopathology).</p>
+    <p>Cross-cultural research aims to answer questions about the <strong>incidence, distributions, and causes</strong> of cultural variation and similarity. It is essentially <em>culture-comparative research</em>.</p>
+  </div>
+
+  <!-- EQUIVALENCE -->
+  <div class="chapter-block fade-in" id="s-equivalence">
+    <div class="section-title"><span class="icon">⚖️</span> Equivalence in Cross-Cultural Research</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Equivalence</div>
+      <p><span class="term">Equivalence</span> refers to the <strong>comparability of measurement outcomes</strong> across cultures. Without equivalence, cross-cultural comparisons are meaningless, inconclusive, or misleading.</p>
+    </div>
+
+    <table class="styled-table">
+      <thead>
+        <tr><th>Type of Equivalence</th><th>What It Ensures</th><th>Example</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Construct Equivalence</strong></td>
+          <td>Constructs, objects, and stimuli have the same meaning and significance across contexts. Has 3 aspects:</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>&nbsp;&nbsp;• Functional</td>
+          <td>Objects/behaviors serve the same function</td>
+          <td>A bicycle = transport in Netherlands, recreation in USA</td>
+        </tr>
+        <tr>
+          <td>&nbsp;&nbsp;• Conceptual</td>
+          <td>Constructs exist and are expressed similarly</td>
+          <td>Concept of "the self" varies across cultures</td>
+        </tr>
+        <tr>
+          <td>&nbsp;&nbsp;• Category</td>
+          <td>Same classification schemes can be used</td>
+          <td>Beer = soft drink (S. Europe) vs. alcoholic drink (N. Europe)</td>
+        </tr>
+        <tr>
+          <td><strong>Translation Equivalence</strong></td>
+          <td>The instrument has the same meaning in another language (equivalence of meaning, not literal translation)</td>
+          <td>Some terms cannot be directly translated</td>
+        </tr>
+        <tr>
+          <td><strong>Calibration Equivalence</strong></td>
+          <td>Units of measurement are comparable (money, distance, weight)</td>
+          <td>Converting km to miles before comparing</td>
+        </tr>
+        <tr>
+          <td><strong>Scalar Equivalence</strong></td>
+          <td>A score on a scale has the same meaning across cultures</td>
+          <td>A "4 on a 5-point scale" means the same thing in both cultures</td>
+        </tr>
+        <tr>
+          <td><strong>Sampling Equivalence</strong></td>
+          <td>Samples are representative and comparable across cultures</td>
+          <td>Matching samples on age, gender, education</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- BIAS -->
+  <div class="chapter-block fade-in" id="s-bias">
+    <div class="section-title"><span class="icon">⚠️</span> Bias in Cross-Cultural Research</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Bias</div>
+      <p><span class="term">Bias</span> refers to differences in a measurement instrument that do not have exactly the same meaning within and across cultures. A study shows bias if differences in measurement outcomes do not correspond to actual cross-cultural differences in the construct being measured. Bias is <strong>systematic</strong> (not random) and <strong>replicable</strong>.</p>
+    </div>
+
+    <div class="note-card">
+      <div class="card-label">🔑 Key Relationship</div>
+      <p>Bias and equivalence are two sides of the same coin. <strong>Bias leads to non-equivalence</strong>. If an instrument is free from bias, measurement outcomes are equivalent. Bias is NOT an inherent characteristic of an instrument — it arises when comparing specific cultural groups.</p>
+    </div>
+
+    <div class="sub-title">Three Types of Bias</div>
+
+    <div class="def-card">
+      <div class="card-label">1. Construct Bias</div>
+      <p>Leads to construct non-equivalence. Caused by <strong>incomplete overlap of construct-relevant behaviors</strong> across cultures. Example: "Filial piety" (being a good child) means something broader in Chinese culture (caring for elderly parents) than in Western culture. An inventory based on one conception will not work for the other.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">2. Method Bias</div>
+      <p>All sources of bias from the methods section. Three types: (a) <strong>Sample bias</strong> — cultural distance increases alternative explanations (social desirability, test wiseness); (b) <strong>Administration method bias</strong> — different procedures, questionnaire instructions, physical conditions, interviewer effects; (c) <strong>Instrument bias</strong> — the test itself favors one culture (e.g., left-to-right vs. right-to-left reading directions affecting matrix tests).</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">3. Item Bias (Differential Item Functioning)</div>
+      <p>Anomalies at the item level. An item is biased if respondents with the same standing on the underlying construct do NOT have the same expected score because of different cultural origins. Caused by: poor translation, ambiguities, low familiarity with item content, culture-specific connotations. Example: A geography test asking "What is the capital of Poland?" favors Polish students over Japanese students with the same geography knowledge level.</p>
+    </div>
+  </div>
+
+  <div class="chapter-block fade-in" id="s-meth-problems">
+    <div class="section-title"><span class="icon">🔧</span> Methodological Problems & Solutions</div>
+
+    <p><strong>Key problems in cross-cultural research:</strong></p>
+    <ul class="content-list">
+      <li>Theoretical and methodological flaws (misunderstanding cultural issues, obscuring biology-culture relationships)</li>
+      <li>Difficulty obtaining <strong>representative samples</strong> (availability, willingness, geographic isolation)</li>
+      <li>Risk of <strong>imposed etic</strong> — imposing Western measurement techniques on non-Western participants</li>
+      <li>Non-equivalence/bias at multiple levels</li>
+    </ul>
+
+    <p><strong>Solutions:</strong></p>
+    <ul class="content-list">
+      <li><strong>Back translation</strong> — use translators fluent in both languages who can also interpret conceptual and cultural differences. Domain knowledge is critical; word-for-word translation guarantees misrepresentation.</li>
+      <li><strong>Emic approach</strong> — use culturally specific methods alongside Western frameworks</li>
+      <li>Develop <strong>new methodological and theoretical principles</strong> to explore cultural organization of psychological phenomena</li>
+      <li>Relate psychological phenomena to <strong>concrete macro-cultural factors</strong> (not abstract ones)</li>
+    </ul>
+  </div>
+
+  <div class="takeaway">
+    <h3>✦ Key Takeaways — Chapter 7</h3>
+    <ul>
+      <li>Emic = insider's view | Etic = outsider's view | Derived Etic = universal from comparing emic studies</li>
+      <li>Absolutism = same everywhere | Relativism = all behavior culturally patterned | Universalism = common base + cultural variation (PREFERRED)</li>
+      <li>Equivalence = comparability of measurements across cultures (many types)</li>
+      <li>Bias = systematic measurement error affecting cross-cultural validity (3 types: Construct, Method, Item)</li>
+      <li>Solutions: Back translation, emic approaches, culture-specific methods</li>
+    </ul>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       CHAPTER 8 — APPLIED TOPICS
+       ============================================================ -->
+  <div class="chapter-block fade-in" id="s-social-behavior">
+    <div class="chapter-number">Chapter 8</div>
+    <h2 class="chapter-title ch-8">Culture & Social Behavior, Personality, and Cognition</h2>
+
+    <div class="section-title"><span class="icon">👥</span> Culture & Social Behavior</div>
+
+    <div class="sub-title">Social Cognition — Thinking About Ourselves and Others</div>
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Social Cognition</div>
+      <p><span class="term">Social Cognition</span> refers to the ways in which individuals interpret, analyze, remember, and use information about the social world. It is the application of cognitive psychology and information processing theory to social psychology. Given cultural embeddedness, a better name might be <em>sociocultural cognition</em>.</p>
+    </div>
+
+    <div class="sub-title">Attribution Theory</div>
+    <p>Attribution refers to how individuals think about the causes of their own or others' behavior — causal explanations for human behavior. People attribute behavior to:</p>
+    <ul class="content-list">
+      <li><strong>Internal causes</strong> — to their own actions and dispositions (dispositional attribution)</li>
+      <li><strong>External causes</strong> — to others or to fate, luck, circumstances (situational attribution)</li>
+    </ul>
+
+    <div class="def-card">
+      <div class="card-label">📖 Fundamental Attribution Error</div>
+      <p>A frequently observed preference for attributions to <strong>internal dispositions</strong>, especially about others' behavior. Long thought to be universal, but anthropological evidence (in Asia & Aboriginal North America) reveals a <strong>preference for contextual/situational attributions</strong> instead. So it is NOT truly universal.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Ultimate Attribution Error</div>
+      <p>The distinction between positively and negatively valued behaviors and between in-group and out-group. Tendency to make <strong>more dispositional attributions for the out-group's negative behavior</strong> while making situational attributions for the in-group (and the opposite for positive behaviors). Also culturally variable.</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Self-Serving Bias</div>
+      <p>Individuals attribute their <strong>successes to internal/dispositional factors</strong> and their <strong>failures to external/situational factors</strong>. Social identity theory adds that people are motivated to make <strong>group-serving attributions</strong> — favoring in-group members' explanations.</p>
+    </div>
+
+    <div class="sub-title">Social Perception — Three Domains of Social Competence</div>
+    <p>Being competent in social perception requires:</p>
+    <ul class="content-list">
+      <li>Knowing that others have thoughts, beliefs, emotions, and intentions</li>
+      <li>Being able to <strong>read</strong> other people's inner states from words, behavior, facial expressions</li>
+      <li><strong>Adjusting</strong> one's actions based on those readings</li>
+    </ul>
+
+    <div class="sub-title">Gender Stereotypes & Culture</div>
+    <p>Gender stereotypes turn on the <span class="highlight">dimension of independence-interdependence</span>:</p>
+    <ul class="content-list">
+      <li><strong>Men:</strong> stereotyped as independent, agentic (goal-driven), achievement-oriented</li>
+      <li><strong>Women:</strong> stereotyped as interdependent, communal, other-oriented</li>
+    </ul>
+    <p>These stereotypes are accepted as <strong>pervasive and universal</strong>, endorsed by both genders across cultures. They affect hiring, promotion, academic performance, and sexual harassment outcomes.</p>
+
+    <div class="sub-title">Social Influence — Power, Conformity, Values</div>
+    <div class="def-card">
+      <div class="card-label">📖 Conformity</div>
+      <p>A form of social influence in which individuals change their attitudes and/or behavior to <strong>adhere to a group or social norm</strong>. Compliance is a form of conformity motivated by reward or fear of punishment. Cross-cultural patterns: collectivist norms facilitate conformity; individualist norms do not. Conformity is higher in lower socioeconomic groups and in stratified/authoritarian societies.</p>
+    </div>
+    <div class="key-card">
+      <div class="card-label">💡 Cross-Cultural Note on Conformity</div>
+      <p>There is a positive correlation between conformity and collectivism, and a negative correlation with individualism and economic wealth. Economically wealthy, individualistic countries show fewer examples of conformity.</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & PERSONALITY -->
+  <div class="chapter-block fade-in" id="s-personality">
+    <div class="section-title"><span class="icon">🧠</span> Culture & Personality</div>
+    <p>Culture plays a valuable role in personality development. Some anthropologists view personality as the <em>subjective aspect of culture</em>, and culture as the <em>collective aspect of personality</em>. Spiro considered personality as an individual aspect of culture and culture as a collective aspect of personality — they are TWO SIDES OF THE SAME LEARNING PROCESS.</p>
+
+    <div class="def-card">
+      <div class="card-label">📖 Key Insight — Gordon Allport</div>
+      <p>Allport considered culture to be an important influence on traits and defined <strong>common traits</strong> as those recognized within a culture. Traits may vary from culture to culture based on differing values, needs, and beliefs. What is a positive trait in one culture may be negative in another.</p>
+    </div>
+
+    <p>Important points:</p>
+    <ul class="content-list">
+      <li>Personality is the outcome of a lifelong interaction between an organism and its ecocultural and sociocultural environment</li>
+      <li>Culture defines which traits and behaviors are important, desirable, or undesirable</li>
+      <li>People in <strong>individualist cultures</strong> tend to display more personally-oriented traits; people in <strong>collectivist cultures</strong> display more socially-oriented traits</li>
+      <li>Some trait psychologists argue heritable personality traits (like the <strong>Big Five</strong>) are <em>prior to culture</em> — encoded in genetics before cultural exposure</li>
+    </ul>
+
+    <div class="amharic-card">
+      <div class="card-label">🇪🇹 Culture & Personality በቀላል አማርኛ</div>
+      <p>ባህልና ስብዕና (Personality) ቀጥተኛ ግኝት ያላቸው ናቸው። ልጅ ሲያድግ ባህሉ ምን ዓይነት ሰው እንዲሆን ይጠቁምለታል — ቀናኢ ነው ወይ? ቡድን-ወዳጅ ነው ወይ? ለምሳሌ በኢትዮጵያ "ትሁት" ሰው ይወደዳል፤ ሌሎች ባህሎች ደሞ "ቀጥተኛ ተናጋሪ"ን ያደንቃሉ።</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & COGNITION -->
+  <div class="chapter-block fade-in" id="s-cognition">
+    <div class="section-title"><span class="icon">💡</span> Culture & Cognition</div>
+    <p>To a certain extent, the way we think and interpret things is shaped by the morals, attitudes, traditions, and whole way of living in the community we grow up in. Culture shapes how people attend to the environment, perceive others, memorize and learn information, and make judgments.</p>
+
+    <div class="sub-title">Three Theoretical Positions on Culture & Thought</div>
+    <ul class="content-list">
+      <li><strong>Wilhelm Wundt (1916)</strong> — higher cognitive functions are affected by cultural practices; when cultures diverge, cognitive processes also diverge</li>
+      <li><strong>Vygotsky & Luria</strong> — human cognition develops in a cultural context; societies diverge in historical trajectories → different cognitive tools → different cognitive tendencies</li>
+      <li><strong>Whorfian Hypothesis (Linguistic Relativity)</strong> — the particular language people speak affects their thought processes. Since linguistic conventions vary greatly across cultures, cognitive processes also vary.</li>
+    </ul>
+
+    <div class="sub-title">Intelligence Across Cultures</div>
+    <p>There is cultural variation in how intelligence is defined. A consensus definition emphasizes: (1) <strong>adaptation to the environment</strong>, (2) ability to think and learn, and (3) <strong>metacognition</strong> (understanding one's own skills).</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>📊 Relativist View</h4>
+        <ul>
+          <li>Intelligence is what a <strong>particular culture defines or values</strong> as intelligent</li>
+          <li>Intelligence has indigenous meaning for each group</li>
+          <li>Anastasi: combination of survival and advancement abilities in <em>that culture</em> = intelligence for that culture</li>
+          <li>Western intelligence tests may not apply cross-culturally</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🌍 Universalist View (Berry)</h4>
+        <ul>
+          <li>There are <strong>universal abilities</strong> all humans possess</li>
+          <li>Humans possess innate abilities to solve problems and measure intelligence</li>
+          <li>All individuals possess common abilities (spatial, cognitive)</li>
+          <li>Berry: development of cognitive styles, spatial abilities, and Piagetian stages are universal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="key-card">
+      <div class="card-label">💡 Cultural Differences in Cognitive Style (Nisbett)</div>
+      <p>Richard Nisbett proposed: <strong>Western/European Americans tend to think ANALYTICALLY</strong> — focusing on focal objects and their features. <strong>East Asians (Chinese, Japanese, Koreans) tend to think HOLISTICALLY</strong> — focusing on context and relationships between the focal object and its environment. Americans process visual information in a field-independent way (less attention to background); Asians process in a context-dependent way (more difficulty separating focal object from context).</p>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Field Dependence vs. Field Independence (Witkin & Berry)</div>
+      <p><span class="term">Field-dependent perceptual mode</span>: perception of an object is greatly influenced by contextual factors — associated with <strong>tight social structure and sedentary agricultural settings</strong>. <span class="term">Field-independent perceptual mode</span>: perception less influenced by context — associated with <strong>loose social structure and mobile hunting settings</strong>.</p>
+    </div>
+
+    <div class="sub-title">Memory Processes & Culture</div>
+    <p>Memory processes are present in every culture, but <strong>strategies for storing and recall vary</strong> — particularly between literate and non-literate peoples. Non-literate populations develop their OWN strategies for complex cognitive tasks. Example: Market children can readily count and make change but struggle with formal school mathematics outside their daily context.</p>
+  </div>
+
+  <!-- CULTURE & LANGUAGE -->
+  <div class="chapter-block fade-in" id="s-language">
+    <div class="section-title"><span class="icon">🗣️</span> Culture & Language</div>
+    <p>The relationship between language and culture is deeply rooted. Kramsch (1998) identified three ways they are related:</p>
+    <ul class="content-list">
+      <li>Through <strong>verbal communication</strong>, members of a society convey cultural actuality (the correct arrangement of words reflects manners and attitudes)</li>
+      <li>Language <strong>embodies cultural reality</strong> — people give significance to their daily life through language</li>
+      <li>Language <strong>symbolizes cultural reality</strong> — local language is a symbol of cultural identity</li>
+    </ul>
+
+    <div class="def-card">
+      <div class="card-label">📖 Sapir-Whorf Hypothesis (Linguistic Relativity)</div>
+      <p>Different thoughts are brought about by different forms of language. One is <strong>limited by the language used to express ideas</strong>. People who share a culture but speak different languages will have different worldviews. Language is rooted in culture AND culture is reflected and passed on by language from one generation to the next. <em>Learning a new language involves learning a new culture.</em></p>
+    </div>
+
+    <div class="key-card">
+      <div class="card-label">💡 Chomsky & Language Universals</div>
+      <p>Early work on language acquisition (influenced by Chomsky) focused on similarities across cultures — proposing underlying <strong>linguistic universals</strong>. More recent work accepts some universals but focuses on cultural VARIATIONS in language acquisition. Cultural and environmental factors influence the sequence and range of vocabulary acquisition.</p>
+    </div>
+
+    <div class="teal-card">
+      <div class="card-label">🔍 Bilingualism — An Advantage!</div>
+      <p>Far from being a handicap, <strong>bilingualism is now seen as an advantage</strong>, both cognitively and socially, when the cultural context is taken into account. The knowledge and use of two or more languages creates a more complex cultural setting than earlier believed.</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & EMOTION -->
+  <div class="chapter-block fade-in" id="s-emotion">
+    <div class="section-title"><span class="icon">❤️</span> Culture & Emotion</div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Component Process Model of Emotion</div>
+      <p>Every emotional experience arises from coordinated changes in <strong>five components</strong>, starting with appraisal:</p>
+    </div>
+
+    <div class="concept-grid">
+      <div class="concept-box">
+        <h4>1. Appraisal Component</h4>
+        <p>Evaluating the event/situation with respect to personal significance, goals, coping potential, novelty, and norms. Triggers all other components.</p>
+      </div>
+      <div class="concept-box">
+        <h4>2. Motivation Component</h4>
+        <p>Changes in action tendencies (fight, flight, freeze) — preparing for appropriate response.</p>
+      </div>
+      <div class="concept-box">
+        <h4>3. Physiological Component</h4>
+        <p>Changes in peripheral autonomic activity (heart rate, respiratory rate) based on appraisal and motivational changes.</p>
+      </div>
+      <div class="concept-box">
+        <h4>4. Expression Component</h4>
+        <p>Changes in expressive motor behavior — facial expressions, body gestures/postures.</p>
+      </div>
+      <div class="concept-box">
+        <h4>5. Feeling Component</h4>
+        <p>Conscious experience associated with changes in all other components — described with categorical labels (anger, happiness, sadness, fear).</p>
+      </div>
+    </div>
+
+    <div class="sub-title">Universality and Cultural Variation in Emotion</div>
+    <p>Darwin (1872) claimed emotions and their expression are universal. Research shows people universally recognize facial expressions of the <span class="highlight">six basic emotions</span>: <strong>happiness, sadness, anger, fear, disgust, and surprise</strong>.</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🌍 Universal Aspects</h4>
+        <ul>
+          <li>Recognition of basic facial expressions is universal</li>
+          <li>Six basic emotions appear across all cultures</li>
+          <li>Ability to produce basic expressions appears universal</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🎭 Culture-Specific Aspects</h4>
+        <ul>
+          <li>Complex emotions (jealousy, love, pride) are more culture-dependent</li>
+          <li>Emotional display rules vary by culture</li>
+          <li>Which emotions are valued as positive/negative differs</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="def-card">
+      <div class="card-label">📖 Cultural Display Rules</div>
+      <p>A <span class="term">cultural display rule</span> is a culturally specific standard governing the types and frequencies of emotional displays considered acceptable. Example: Americans are more likely to express negative emotions (fear, anger, disgust) both alone and with others; Japanese individuals do so mainly while alone. Men in the USA are often ostracized for crying; in Eskimo populations, expressing anger can result in social ostracism.</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & PERCEPTION -->
+  <div class="chapter-block fade-in" id="s-perception">
+    <div class="section-title"><span class="icon">👁️</span> Culture & Perception</div>
+    <p>Research on culture and perception was initiated by anthropologists in the early 20th century. Two main theoretical approaches explain cultural variations in perception:</p>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🏔️ Ecological Approach</h4>
+        <ul>
+          <li>Explains cultural variations by referring to the <strong>habitat</strong> (natural environment, economy, livelihood)</li>
+          <li>Example: Murray Islanders and Toda tribe members showed smaller errors in the Müller-Lyer illusion compared to Westerners</li>
+          <li>Environmental conditions and activities determine cultural differences in perception</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🔤 Semiotic Approach</h4>
+        <ul>
+          <li>People perceive the world not by accessing raw reality but by referring to a <strong>meaning system</strong> historically maintained and intersubjectively shared</li>
+          <li>Creates a sociocultural reality</li>
+          <li>Initial ecology contributes to metaphysics and epistemology of a culture</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-title">Three Steps in the Perception Process (All Affected by Culture)</div>
+    <ul class="content-list">
+      <li><strong>Selection</strong> — Within physiological limits, we are exposed to more stimuli than we can manage; culture determines what we attend to</li>
+      <li><strong>Organization</strong> — We group perceptions into categories provided by language; language gives conceptual categories that influence encoding and storage</li>
+      <li><strong>Interpretation</strong> — Attaching meaning to sense data; the same situation can be interpreted very differently across cultures</li>
+    </ul>
+
+    <div class="key-card">
+      <div class="card-label">💡 Face Recognition and Culture</div>
+      <p>East Asians rely more on <strong>peripheral vision</strong> to process facial features. They fixate more on the <strong>center of faces</strong> and less on the eyes and mouth areas than Westerners. East Asians process the eyes and mouth while fixating on the center — they rely more on peripheral processing. Westerners fixate directly on the eyes and mouth.</p>
+    </div>
+
+    <div class="example-card">
+      <div class="card-label">🌍 Example — Müller-Lyer Illusion</div>
+      <p>The Müller-Lyer illusion (where two lines of equal length look different due to arrow-head orientations) is stronger in Western, carpentered environments. People from cultures without right-angle architecture (like some African populations) are LESS susceptible to this illusion, suggesting perception is shaped by environmental experience.</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & HEALTH -->
+  <div class="chapter-block fade-in" id="s-health">
+    <div class="section-title"><span class="icon">🏥</span> Culture & Health Behaviors</div>
+    <p>Health and illness are defined, labeled, evaluated, and acted upon in the context of culture.</p>
+
+    <div class="def-card">
+      <div class="card-label">📖 Definition — Health Behaviors</div>
+      <p><span class="term">Health behaviors</span> (Conner & Norman, 1996): any activity undertaken for the purpose of <strong>preventing or detecting disease or for improving health and well-being</strong>. Includes medical service usage, compliance with medical regimens, and self-directed behaviors (diet, exercise, smoking, alcohol consumption).</p>
+    </div>
+
+    <p>Culture influences health in multiple ways:</p>
+    <ul class="content-list">
+      <li>Dictates the <strong>language used to define issues</strong> and identify problems</li>
+      <li>Cultural values determine <strong>treatment decisions</strong> and who makes them</li>
+      <li>Cultural understanding can be a source of <strong>health resilience</strong></li>
+      <li>Culture influences <strong>new diagnostic methods, prognosis, symptomatic patterns</strong>, and whether something is considered an illness at all</li>
+      <li>Each culture has its own <strong>conceptual/explanatory model for illness and health</strong></li>
+      <li>Cultural contexts influence how suffering is <strong>caused, experienced, and expressed</strong></li>
+    </ul>
+
+    <div class="teal-card">
+      <div class="card-label">🔍 Key Idea — Sodi and Bojuwoye</div>
+      <p>"Culture influences conceptualizations about illness, health and healthcare. The most significant instrument in healing or healthcare delivery is the <strong>client's culture</strong>." The meaning of illness for an individual is grounded in the network of meanings of illness within that individual's culture.</p>
+    </div>
+  </div>
+
+  <!-- CULTURE & PSYCHOPATHOLOGY -->
+  <div class="chapter-block fade-in" id="s-psychopathology">
+    <div class="section-title"><span class="icon">🧩</span> Culture & Psychopathology</div>
+    <p>Psychological disorders occur in every culture, but they may <strong>present differently from society to society</strong>. Culture can affect psychological disorders in at least <strong>five areas</strong>:</p>
+    <ul class="content-list">
+      <li><strong>Subjective experience</strong> — how the person experiences the disorder internally</li>
+      <li><strong>Idioms of distress</strong> — culturally specific ways of expressing suffering</li>
+      <li><strong>Diagnoses</strong> — what is considered a disorder varies cross-culturally</li>
+      <li><strong>Treatment</strong> — what interventions are available and acceptable</li>
+      <li><strong>Outcome</strong> — prognosis and recovery differ across cultures</li>
+    </ul>
+
+    <div class="compare-grid">
+      <div class="compare-col left">
+        <h4>🔀 Relativist Perspective</h4>
+        <ul>
+          <li>Psychological disorders can ONLY be understood within their <strong>unique cultural context</strong></li>
+          <li>Cultivates the idea of <strong>peripheral symptoms</strong> (symptoms vary by culture)</li>
+          <li>Diagnosis must be culturally grounded</li>
+        </ul>
+      </div>
+      <div class="compare-col right">
+        <h4>🌍 Universalist Perspective</h4>
+        <ul>
+          <li>There are <strong>absolute, invariable symptoms of psychopathology</strong> across cultures</li>
+          <li>Fosters the notion of <strong>central symptoms</strong> (core symptoms are universal)</li>
+          <li>Core disorders appear in all cultures</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="key-card">
+      <div class="card-label">💡 Culture-Bound Syndromes Revisited</div>
+      <p>The debate between these perspectives is illustrated by <span class="term">culture-bound syndromes</span> — patterns of aberrant behavior limited to specific societies but actually occurring in many unrelated cultures. They may or may not link to standard diagnostic manuals (DSM, ICD).</p>
+    </div>
+
+    <p>Other disorders with cross-cultural occurrence (with cultural variation in presentation): <strong>anxiety disorders, depressive disorders, schizophrenia, suicide, personality disorders, and substance abuse</strong>.</p>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================================
+       EXAM PREPARATION
+       ============================================================ -->
+  <div id="exam-prep" class="chapter-block fade-in">
+    <div class="exam-section">
+      <h2>📝 Comprehensive Exam Preparation</h2>
+      <p style="text-align:center;color:#94a3b8;margin-bottom:28px;font-size:15px;">Possible exam questions based on the course content</p>
+
+      <div class="exam-q">
+        <div class="q-num">Q1 — Short Answer</div>
+        <p>Define culture according to Berry et al. (2002) and Triandis et al. (1993). What are the three components of culture in Berry's definition?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q2 — Short Answer</div>
+        <p>Distinguish between ethnocentrism, stereotype, prejudice, and discrimination. Give an example of each.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q3 — Short Answer</div>
+        <p>List and explain the seven characteristics of culture. Why is understanding these characteristics important for cross-cultural psychology?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q4 — Essay</div>
+        <p>Compare and contrast the three approaches to the psychology of culture: indigenous psychology, cultural psychology, and cross-cultural psychology. How are they different in their goals, methods, and perspectives?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q5 — Essay</div>
+        <p>Explain the three goals of cross-cultural psychology. How do the concepts of imposed etic, emic, and derived etic relate to each of these goals?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q6 — Short Answer</div>
+        <p>What are the four acculturation strategies identified by Berry? Which strategy is generally associated with the best psychological outcomes, and why?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q7 — Essay</div>
+        <p>Describe Bronfenbrenner's Ecological Systems Theory. Explain each system level and provide an example of how each level influences a child's development in an Ethiopian context.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q8 — Short Answer</div>
+        <p>Explain Vygotsky's Zone of Proximal Development (ZPD). How does cultural context mediate learning according to this theory?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q9 — Essay</div>
+        <p>Compare the independent and interdependent self-construals proposed by Markus and Kitayama (1991). How does this distinction explain cross-cultural differences in social behavior, cognition, and emotion?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q10 — Short Answer</div>
+        <p>What is the difference between absolutism, relativism, and universalism in cross-cultural psychology? Which position is most favored and why?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q11 — Short Answer</div>
+        <p>Define equivalence and bias in cross-cultural research. Explain three types of equivalence and three types of bias with examples.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q12 — Essay</div>
+        <p>How does culture influence cognitive processes? Discuss cultural differences in thinking style (analytical vs. holistic), memory strategies, and intelligence conceptions, with reference to specific theories and researchers.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q13 — Short Answer</div>
+        <p>Explain the component process model of emotion. How do cultural display rules affect emotional expression? Give cross-cultural examples.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q14 — Essay</div>
+        <p>Discuss the relationship between language and culture. What is the Sapir-Whorf hypothesis? How does language influence thought and cognition?</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q15 — Short Answer</div>
+        <p>What are the five areas in which culture can affect psychological disorders? Explain the relativist and universalist perspectives on culture and psychopathology.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q16 — Short Answer</div>
+        <p>What are Hofstede's five dimensions of culture? Apply them to compare Ethiopian culture with a Western culture of your choice.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q17 — Short Answer</div>
+        <p>Explain the three forms of cultural transmission (vertical, horizontal, oblique) with an example for each.</p>
+      </div>
+      <div class="exam-q">
+        <div class="q-num">Q18 — Essay</div>
+        <p>How does culture influence parenting practices and child development? Use at least THREE theoretical frameworks discussed in this course to support your answer.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FULL REVISION SUMMARY
+       ============================================================ -->
+  <div id="revision" class="chapter-block fade-in">
+    <div class="chapter-number">Final Revision</div>
+    <h2 class="chapter-title" style="border-color: var(--gold);">Complete Revision Summary</h2>
+
+    <div class="memory-grid">
+      <div class="memory-box">
+        <div class="mem-icon">🎯</div>
+        <h4>Culture Definition (Berry)</h4>
+        <p><strong>Attitudes + Behaviors + Symbols</strong> shared by a large group, passed across generations.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🔁</div>
+        <h4>Cultural Transmission</h4>
+        <p><strong>Vertical</strong> (parent→child), <strong>Horizontal</strong> (peer↔peer), <strong>Oblique</strong> (adult/institution→child)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🌍</div>
+        <h4>Acculturation (4 Strategies)</h4>
+        <p><strong>Integration</strong> (best) → Separation → Assimilation → <strong>Marginalisation</strong> (worst)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🔢</div>
+        <h4>Hofstede's 5 Dimensions</h4>
+        <p>Power Distance, Uncertainty Avoidance, Individualism/Collectivism, Masculinity/Femininity, Long/Short-term Orientation</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🏫</div>
+        <h4>3 Approaches</h4>
+        <p><strong>Indigenous</strong> (local tools), <strong>Cultural</strong> (one culture, deep), <strong>Cross-Cultural</strong> (compare cultures)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🎯</div>
+        <h4>3 Goals of Cross-Cultural Psych</h4>
+        <p><strong>T</strong>est (Imposed Etic) → <strong>E</strong>xplore (Emic) → <strong>I</strong>ntegrate (Derived Etic)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">⭕</div>
+        <h4>Bronfenbrenner's Systems</h4>
+        <p>Micro → Meso → Exo → Macro → Chrono (think: smallest to biggest circle around the child)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🧠</div>
+        <h4>Vygotsky ZPD</h4>
+        <p>Zone between what child CAN do alone vs. what they CAN do WITH guidance. Learning happens in this zone.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">👤</div>
+        <h4>Self-Construal (Markus & Kitayama)</h4>
+        <p><strong>Independent</strong> = Western, individual-focused. <strong>Interdependent</strong> = Eastern/African, relationship-focused.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">⚖️</div>
+        <h4>3 Theoretical Orientations</h4>
+        <p><strong>Absolutism</strong> (same everywhere) → <strong>Relativism</strong> (all culturally patterned) → <strong>Universalism</strong> (✅ PREFERRED: basic universal + cultural variation)</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">📏</div>
+        <h4>Equivalence & Bias</h4>
+        <p><strong>Equivalence</strong> = comparability of measurements. <strong>Bias</strong> = systematic error. Three bias types: Construct, Method, Item.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🎭</div>
+        <h4>Emotion & Culture</h4>
+        <p>6 basic emotions are universal. Complex emotions are culturally variable. Cultural display rules govern emotional expression.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🗣️</div>
+        <h4>Sapir-Whorf Hypothesis</h4>
+        <p>Language shapes thought. Different languages → different worldviews. Language is rooted in culture; learning new language = learning new culture.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">💡</div>
+        <h4>Cognitive Styles</h4>
+        <p>Westerners = <strong>Analytical</strong> (focal object, features). East Asians = <strong>Holistic</strong> (context, relationships). Field dependent vs. Field independent.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">🏥</div>
+        <h4>Culture & Psychopathology</h4>
+        <p>Disorders in 5 areas: Subjective experience, Idioms of distress, Diagnoses, Treatment, Outcome. Relativist vs. Universalist perspectives.</p>
+      </div>
+      <div class="memory-box">
+        <div class="mem-icon">👪</div>
+        <h4>Developmental Niche (Super & Harkness)</h4>
+        <p>3 subsystems: Physical/Social Settings + Customs + Caretaker Psychology (parental ethnotheories)</p>
+      </div>
+    </div>
+
+    <div class="takeaway">
+      <h3>✦ The BIG Picture — Master Summary</h3>
+      <ul>
+        <li><strong>Culture</strong> = learned, shared, dynamic, adaptive, cumulative, transmitted, diverse set of attitudes, behaviors, symbols</li>
+        <li><strong>Three approaches:</strong> Indigenous (culture-specific tools), Cultural (deep one-culture study), Cross-Cultural (comparative)</li>
+        <li><strong>Three goals:</strong> Test (imposed etic) → Explore (emic) → Integrate (derived etic) → Universal Psychology</li>
+        <li><strong>Development:</strong> Culture shapes development through multiple systems (Bronfenbrenner), ZPD/cultural tools (Vygotsky), activity settings (Whiting), developmental niche (Super & Harkness)</li>
+        <li><strong>Self:</strong> Independent self (Western) vs. Interdependent self (Eastern/African) — both shaped by culture</li>
+        <li><strong>Methodology:</strong> Equivalence (comparability) + Bias (systematic errors) are key challenges</li>
+        <li><strong>Applied topics:</strong> Culture influences social cognition, personality, thinking style, language, emotion expression, perception, health behaviors, and psychopathology</li>
+        <li><strong>Preferred theoretical position:</strong> Universalism — basic human characteristics are universal, but culture shapes their expression</li>
+      </ul>
+    </div>
+
+    <div class="key-card" style="margin-top:24px;">
+      <div class="card-label">🎓 Important People to Remember</div>
+      <p>
+        <strong>Berry</strong> (ecocultural framework, acculturation strategies, universalism) •
+        <strong>Bronfenbrenner</strong> (ecological systems: micro/meso/exo/macro/chrono) •
+        <strong>Vygotsky</strong> (ZPD, cultural tools, sociocultural learning) •
+        <strong>Hofstede</strong> (5 cultural dimensions) •
+        <strong>Markus & Kitayama</strong> (independent/interdependent self) •
+        <strong>Triandis</strong> (individualism/collectivism, cross-cultural psychology definition) •
+        <strong>Kağıtçıbaşı</strong> (autonomy-relatedness, model of family change) •
+        <strong>Super & Harkness</strong> (developmental niche, parental ethnotheories) •
+        <strong>Keller</strong> (cultural model of parenting) •
+        <strong>Nisbett</strong> (analytical vs. holistic thinking) •
+        <strong>Sapir & Whorf</strong> (linguistic relativity) •
+        <strong>Sumner</strong> (coined "ethnocentrism") •
+        <strong>Kim & Berry</strong> (indigenous psychology definition) •
+        <strong>Whiting & Whiting</strong> (behavioral-setting model)
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="text-align:center;padding:40px 0 20px;color:#94a3b8;font-size:13px;border-top:1px solid #e2e8f0;margin-top:40px;">
+    <p style="margin-bottom:4px;">📚 Psyc 3066 — Cross-Cultural Psychology | Complete Study Guide</p>
+    <p>Dame Abera (PhD), Associate Professor of Psychology · October 2024</p>
+    <p style="margin-top:8px;color:#d97706;font-weight:700;">Study hard. Score 100%. 🎯</p>
+  </div>
+
+  </div><!-- /content -->
+</main>
+
+<a href="#" id="backTop" title="Back to top">↑</a>
+
+<script>
+// Progress bar
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = (scrollTop / docHeight) * 100;
+  document.getElementById('progress-bar').style.width = progress + '%';
+
+  // Back to top button
+  const btn = document.getElementById('backTop');
+  if (scrollTop > 400) btn.classList.add('show');
+  else btn.classList.remove('show');
+});
+
+// Fade-in on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Active nav item on scroll
+const sections = document.querySelectorAll('[id]');
+const navItems = document.querySelectorAll('.nav-item');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop;
+    if (window.scrollY >= sectionTop - 100) {
+      current = section.getAttribute('id');
+    }
+  });
+  navItems.forEach(item => {
+    item.classList.remove('active');
+    if (item.getAttribute('href') === '#' + current) {
+      item.classList.add('active');
+    }
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
